@@ -26636,3 +26636,5 @@
 {"id": 330, "step": "skip", "why": "발행 시간대(KST 8~23시) 밖", "t": "2026-11-28 15:20:25Z"}
 {"step": "refill-claude-needed", "pending": 52, "t": "2026-11-28 15:27:51Z"}
 {"step": "refill-alert-sent", "reason": "refill-claude-needed", "telegram": true, "t": "2026-11-28 15:27:52Z"}
+{"step": "status", "due": [330, 334, 335, 336, 338, 340, 341], "pending": 52, "t": "2026-11-28 15:30:30Z"}
+{"id": 330, "step": "skip", "why": "발행 시간대(KST 8~23시) 밖", "t": "2026-11-28 15:30:30Z"}
