@@ -26614,3 +26614,6 @@
 {"id": 340, "step": "skip", "why": "daily cap", "t": "2026-11-28 13:50:30Z"}
 {"id": 335, "step": "skip", "why": "daily cap", "t": "2026-11-28 13:50:30Z"}
 {"id": 334, "step": "skip", "why": "daily cap", "t": "2026-11-28 13:50:30Z"}
+{"step": "whoami", "username": "happyday_more", "dry": false, "t": "2026-11-28 14:00:38Z"}
+{"step": "status", "due": [330, 334, 335, 336, 338, 340, 341], "pending": 52, "t": "2026-11-28 14:00:39Z"}
+{"id": 330, "step": "skip", "why": "발행 시간대(KST 8~23시) 밖", "t": "2026-11-28 14:00:39Z"}
