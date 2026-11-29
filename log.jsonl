@@ -26801,3 +26801,10 @@
 {"step": "publish-timing", "kind": "reply", "gap_sec": 19.7, "attempts": 1, "t": "2026-11-29 00:01:49Z"}
 {"id": 341, "step": "reply", "reply_id": "18426939622152795", "t": "2026-11-29 00:01:49Z"}
 {"id": 341, "step": "verify", "result": "ok", "url": "https://www.threads.com/@happyday_more/post/DgTfmRFkcR3", "t": "2026-11-29 00:01:49Z"}
+{"step": "status", "due": [334, 335, 336, 338, 340, 349], "pending": 50, "t": "2026-11-29 00:10:25Z"}
+{"id": 338, "step": "skip", "why": "min gap", "t": "2026-11-29 00:10:25Z"}
+{"id": 340, "step": "skip", "why": "min gap", "t": "2026-11-29 00:10:25Z"}
+{"id": 335, "step": "skip", "why": "min gap", "t": "2026-11-29 00:10:25Z"}
+{"id": 334, "step": "skip", "why": "min gap", "t": "2026-11-29 00:10:25Z"}
+{"id": 336, "step": "skip", "why": "min gap", "t": "2026-11-29 00:10:25Z"}
+{"id": 349, "step": "skip", "why": "min gap", "t": "2026-11-29 00:10:25Z"}
