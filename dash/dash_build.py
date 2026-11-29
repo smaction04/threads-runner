@@ -59,6 +59,8 @@ def sync_with_queue(rows, q, warns):
     by_link = {p["link"]: p for p in ps if isinstance(p.get("link"), str) and p["link"]}
     qt = {}
     for it in q:
+        if isinstance(it, dict) and it.get("status") == "skipped":
+            continue
         try:
             s = kst(it["at"])
         except (KeyError, TypeError, ValueError, OverflowError, OSError):
