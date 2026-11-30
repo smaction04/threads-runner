@@ -27203,3 +27203,5 @@
 {"step": "publish-timing", "kind": "reply", "gap_sec": 21.4, "attempts": 1, "t": "2026-11-30 12:24:14Z"}
 {"id": 367, "step": "reply", "reply_id": "18399187723165582", "t": "2026-11-30 12:24:14Z"}
 {"id": 367, "step": "verify", "result": "ok", "url": "https://www.threads.com/@happyday_more/post/DgXZXUzlr1a", "t": "2026-11-30 12:24:15Z"}
+{"step": "whoami", "username": "happyday_more", "dry": false, "t": "2026-11-30 13:00:48Z"}
+{"step": "status", "due": [], "pending": 46, "t": "2026-11-30 13:00:48Z"}
