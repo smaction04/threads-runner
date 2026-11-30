@@ -27165,3 +27165,5 @@
 {"id": 368, "step": "verify", "result": "ok", "url": "https://www.threads.com/@happyday_more/post/DgW9vYnEaaa", "t": "2026-11-30 08:23:00Z"}
 {"step": "whoami", "username": "happyday_more", "dry": false, "t": "2026-11-30 09:00:39Z"}
 {"step": "status", "due": [], "pending": 50, "t": "2026-11-30 09:00:39Z"}
+{"step": "status", "due": [369], "pending": 50, "t": "2026-11-30 09:10:25Z"}
+{"id": 369, "step": "skip", "why": "min gap", "t": "2026-11-30 09:10:25Z"}
