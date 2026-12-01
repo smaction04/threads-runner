@@ -27367,3 +27367,35 @@
 {"step": "whoami", "username": "happyday_more", "dry": false, "t": "2026-12-01 15:00:51Z"}
 {"step": "status", "due": [], "pending": 30, "t": "2026-12-01 15:00:51Z"}
 {"step": "refill-claude-needed", "pending": 30, "t": "2026-12-01 15:47:14Z"}
+{"step": "refill-add", "id": 419, "product": 317, "at": "2026-12-04 22:25", "style": "추천형", "t": "2026-12-01 15:56:41Z"}
+{"step": "refill-add", "id": 420, "product": 357, "at": "2026-12-04 13:25", "style": "이야기형", "t": "2026-12-01 15:56:41Z"}
+{"step": "refill-add", "id": 421, "product": 355, "at": "2026-12-04 08:25", "style": "가치형", "t": "2026-12-01 15:56:41Z"}
+{"step": "refill-add", "id": 422, "product": 345, "at": "2026-12-04 19:25", "style": "발견형", "t": "2026-12-01 15:56:41Z"}
+{"step": "refill-add", "id": 423, "product": 346, "at": "2026-12-04 15:25", "style": "비교형", "t": "2026-12-01 15:56:41Z"}
+{"step": "refill-add", "id": 424, "product": 347, "at": "2026-12-04 10:25", "style": "체크리스트형", "t": "2026-12-01 15:56:41Z"}
+{"step": "refill-add", "id": 425, "product": 348, "at": "2026-12-04 17:25", "style": "공감형", "t": "2026-12-01 15:56:41Z"}
+{"step": "refill-add", "id": 426, "product": 368, "at": "2026-12-04 11:25", "style": "가치형", "t": "2026-12-01 15:56:41Z"}
+{"step": "refill-add", "id": 427, "product": 349, "at": "2026-12-04 20:25", "style": "질문형", "t": "2026-12-01 15:56:41Z"}
+{"step": "refill-add", "id": 428, "product": 369, "at": "2026-12-04 21:25", "style": "이야기형", "t": "2026-12-01 15:56:41Z"}
+{"step": "refill-add", "id": 429, "product": 350, "at": "2026-12-04 09:25", "style": "한줄형", "t": "2026-12-01 15:56:41Z"}
+{"step": "refill-add", "id": 430, "product": 370, "at": "2026-12-04 12:25", "style": "전환형", "t": "2026-12-01 15:56:41Z"}
+{"step": "refill-add", "id": 431, "product": 351, "at": "2026-12-04 18:25", "style": "체크리스트형", "t": "2026-12-01 15:56:41Z"}
+{"step": "refill-add", "id": 432, "product": 356, "at": "2026-12-04 16:25", "style": "가치형", "t": "2026-12-01 15:56:41Z"}
+{"step": "refill-add", "id": 433, "product": 359, "at": "2026-12-04 14:25", "style": "질문형", "t": "2026-12-01 15:56:41Z"}
+{"step": "refill-add", "id": 434, "product": 358, "at": "2026-12-05 22:14", "style": "전환형", "t": "2026-12-01 15:56:41Z"}
+{"step": "refill-add", "id": 435, "product": 371, "at": "2026-12-05 09:14", "style": "이야기형", "t": "2026-12-01 15:56:41Z"}
+{"step": "refill-add", "id": 436, "product": 360, "at": "2026-12-05 11:14", "style": "공감형", "t": "2026-12-01 15:56:41Z"}
+{"step": "refill-add", "id": 437, "product": 362, "at": "2026-12-05 08:14", "style": "가치형", "t": "2026-12-01 15:56:41Z"}
+{"step": "refill-add", "id": 438, "product": 363, "at": "2026-12-05 17:14", "style": "전환형", "t": "2026-12-01 15:56:41Z"}
+{"step": "refill-add", "id": 439, "product": 364, "at": "2026-12-05 16:14", "style": "이야기형", "t": "2026-12-01 15:56:41Z"}
+{"step": "refill-add", "id": 440, "product": 372, "at": "2026-12-05 20:14", "style": "전환형", "t": "2026-12-01 15:56:41Z"}
+{"step": "refill-add", "id": 441, "product": 365, "at": "2026-12-05 12:14", "style": "가치형", "t": "2026-12-01 15:56:41Z"}
+{"step": "refill-add", "id": 442, "product": 373, "at": "2026-12-05 13:14", "style": "가치형", "t": "2026-12-01 15:56:41Z"}
+{"step": "refill-add", "id": 443, "product": 366, "at": "2026-12-05 21:14", "style": "이야기형", "t": "2026-12-01 15:56:41Z"}
+{"step": "refill-add", "id": 444, "product": 374, "at": "2026-12-05 14:14", "style": "전환형", "t": "2026-12-01 15:56:41Z"}
+{"step": "refill-add", "id": 445, "product": 367, "at": "2026-12-05 15:14", "style": "가치형", "t": "2026-12-01 15:56:41Z"}
+{"step": "refill-add", "id": 446, "product": 375, "at": "2026-12-05 18:14", "style": "이야기형", "t": "2026-12-01 15:56:41Z"}
+{"step": "refill-add", "id": 447, "product": 361, "at": "2026-12-05 19:14", "style": "한줄형", "t": "2026-12-01 15:56:41Z"}
+{"step": "refill-add", "id": 448, "product": 183, "at": "2026-12-05 10:14", "style": "발견형", "t": "2026-12-01 15:56:41Z"}
+{"step": "refill-done", "added": 30, "t": "2026-12-01 15:56:41Z"}
+{"step": "refill-alert-resolved", "reason": "refill-claude-needed", "t": "2026-12-01 15:56:41Z"}
