@@ -27303,3 +27303,4 @@
 {"step": "publish-timing", "kind": "reply", "gap_sec": 20.6, "attempts": 1, "t": "2026-12-01 06:13:43Z"}
 {"id": 380, "step": "reply", "reply_id": "18139670827660976", "t": "2026-12-01 06:13:43Z"}
 {"id": 380, "step": "verify", "result": "ok", "url": "https://www.threads.com/@happyday_more/post/DgZTvzHEX7M", "t": "2026-12-01 06:13:44Z"}
+{"step": "refill-claude-needed", "pending": 37, "t": "2026-12-01 06:47:14Z"}
