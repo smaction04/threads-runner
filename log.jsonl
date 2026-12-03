@@ -27710,3 +27710,4 @@
 {"step": "status", "due": [], "pending": 45, "t": "2026-12-03 16:00:46Z"}
 {"step": "whoami", "username": "happyday_more", "dry": false, "t": "2026-12-03 17:00:43Z"}
 {"step": "status", "due": [], "pending": 45, "t": "2026-12-03 17:00:43Z"}
+{"step": "refill-claude-needed", "pending": 45, "t": "2026-12-03 17:16:07Z"}
