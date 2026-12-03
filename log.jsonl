@@ -27676,3 +27676,5 @@
 {"step": "refill-add", "id": 463, "product": 379, "at": "2026-12-06 13:22", "style": "한줄형", "t": "2026-12-03 10:45:55Z"}
 {"step": "refill-done", "added": 15, "t": "2026-12-03 10:45:55Z"}
 {"step": "refill-alert-resolved", "reason": "refill-claude-needed", "t": "2026-12-03 10:45:55Z"}
+{"step": "whoami", "username": "happyday_more", "dry": false, "t": "2026-12-03 11:00:41Z"}
+{"step": "status", "due": [], "pending": 48, "t": "2026-12-03 11:00:41Z"}
