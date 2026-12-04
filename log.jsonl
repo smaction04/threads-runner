@@ -27785,3 +27785,9 @@
 {"step": "refill-add", "id": 478, "product": 402, "at": "2026-12-07 15:18", "style": "한줄형", "t": "2026-12-04 03:13:52Z"}
 {"step": "refill-done", "added": 15, "t": "2026-12-04 03:13:52Z"}
 {"step": "refill-alert-resolved", "reason": "refill-claude-needed", "t": "2026-12-04 03:13:52Z"}
+{"step": "status", "due": [420], "pending": 55, "t": "2026-12-04 04:30:30Z"}
+{"step": "publish-timing", "kind": "post", "gap_sec": 18.0, "attempts": 1, "t": "2026-12-04 04:32:36Z"}
+{"id": 420, "step": "post", "post_id": "17962313568329619", "t": "2026-12-04 04:32:36Z"}
+{"step": "publish-timing", "kind": "reply", "gap_sec": 22.3, "attempts": 1, "t": "2026-12-04 04:33:08Z"}
+{"id": 420, "step": "reply", "reply_id": "17909908578602356", "t": "2026-12-04 04:33:08Z"}
+{"id": 420, "step": "verify", "result": "ok", "url": "https://www.threads.com/@happyday_more/post/Dgg2noaDgRP", "t": "2026-12-04 04:33:08Z"}
