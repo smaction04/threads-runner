@@ -27956,3 +27956,20 @@
 {"step": "publish-timing", "kind": "reply", "gap_sec": 19.9, "attempts": 1, "t": "2026-12-05 06:23:20Z"}
 {"id": 445, "step": "reply", "reply_id": "18119644775025614", "t": "2026-12-05 06:23:20Z"}
 {"id": 445, "step": "verify", "result": "ok", "url": "https://www.threads.com/@happyday_more/post/DgjoB6HETMz", "t": "2026-12-05 06:23:20Z"}
+{"step": "refill-add", "id": 479, "product": 404, "at": "2026-12-08 19:25", "style": "전환형", "t": "2026-12-05 06:40:08Z"}
+{"step": "refill-add", "id": 480, "product": 395, "at": "2026-12-08 22:25", "style": "가치형", "t": "2026-12-05 06:40:08Z"}
+{"step": "refill-add", "id": 481, "product": 407, "at": "2026-12-08 10:25", "style": "체크리스트형", "t": "2026-12-05 06:40:08Z"}
+{"step": "refill-add", "id": 482, "product": 405, "at": "2026-12-08 20:25", "style": "이야기형", "t": "2026-12-05 06:40:08Z"}
+{"step": "refill-add", "id": 483, "product": 406, "at": "2026-12-08 18:25", "style": "전환형", "t": "2026-12-05 06:40:08Z"}
+{"step": "refill-add", "id": 484, "product": 413, "at": "2026-12-08 14:25", "style": "가치형", "t": "2026-12-05 06:40:08Z"}
+{"step": "refill-add", "id": 485, "product": 408, "at": "2026-12-08 21:25", "style": "전환형", "t": "2026-12-05 06:40:08Z"}
+{"step": "refill-add", "id": 486, "product": 415, "at": "2026-12-08 08:25", "style": "이야기형", "t": "2026-12-05 06:40:08Z"}
+{"step": "refill-add", "id": 487, "product": 422, "at": "2026-12-08 13:25", "style": "이야기형", "t": "2026-12-05 06:40:08Z"}
+{"step": "refill-add", "id": 488, "product": 430, "at": "2026-12-08 09:25", "style": "가치형", "t": "2026-12-05 06:40:08Z"}
+{"step": "refill-add", "id": 489, "product": 423, "at": "2026-12-08 17:25", "style": "전환형", "t": "2026-12-05 06:40:08Z"}
+{"step": "refill-add", "id": 490, "product": 431, "at": "2026-12-08 16:25", "style": "이야기형", "t": "2026-12-05 06:40:08Z"}
+{"step": "refill-add", "id": 491, "product": 409, "at": "2026-12-08 12:25", "style": "한줄형", "t": "2026-12-05 06:40:08Z"}
+{"step": "refill-add", "id": 492, "product": 424, "at": "2026-12-08 15:25", "style": "가치형", "t": "2026-12-05 06:40:08Z"}
+{"step": "refill-add", "id": 493, "product": 416, "at": "2026-12-08 11:25", "style": "질문형", "t": "2026-12-05 06:40:08Z"}
+{"step": "refill-done", "added": 15, "t": "2026-12-05 06:40:08Z"}
+{"step": "refill-alert-resolved", "reason": "refill-claude-needed", "t": "2026-12-05 06:40:08Z"}

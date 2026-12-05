@@ -322,6 +322,8 @@ def main():
             it = {"id": nid, "at": at, "text": text, "comment": DISCLOSURE + chr(10) + prod["link"], "status": "scheduled",
                   "post_id": None, "reply_id": None, "verified": None, "error": None, "source_draft": None,
                   "product": prod["id"], "auto": True, "style": style, "spcl": 1}
+            if prod.get("image"):
+                it["image_url"] = prod["image"]
             sched = time.strftime("%Y-%m-%d %H:%M", time.gmtime(at + KST))
             row = {"no": nno, "when": sched, "status": "예약", "how": "깃허브", "product": prod["name"][:20],
                    "price": prod["price"], "style": style, "first_line": text.splitlines()[0], "chars": len(text),

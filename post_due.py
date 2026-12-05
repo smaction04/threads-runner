@@ -97,10 +97,10 @@ def wait_ready(cid, timeout=120):
     raise NotReady("container wait timeout")
 
 
-def publish(text, reply_to=None):
+def publish(text, reply_to=None, image_url=None):
     if DRY:
         raise RuntimeError("연습 모드에서는 게시하지 않음")
-    p = {"media_type": "TEXT", "text": text}
+    p = {"media_type": "IMAGE", "image_url": image_url, "text": text} if image_url else {"media_type": "TEXT", "text": text}
     if reply_to:
         p["reply_to_id"] = reply_to
     cid = api("POST", f"/{UID}/threads", p)["id"]
@@ -400,7 +400,16 @@ def main():
                 it["post_id"] = dup
                 log(id=it["id"], step="dup-found", post_id=dup)
             else:
-                it["post_id"] = publish(it["text"])
+                try:
+                    it["post_id"] = publish(it["text"], image_url=it.get("image_url"))
+                except Ambiguous:
+                    raise
+                except RuntimeError as e:
+                    if not it.get("image_url"):
+                        raise
+                    log(id=it["id"], step="image-failed-text-only", error=str(e)[:160])
+                    it["image_failed"] = str(e)[:160]
+                    it["post_id"] = publish(it["text"])
             it["posted_at"] = int(time.time())
             it["reply_tries"] = 1
             it["status"] = "partial"
