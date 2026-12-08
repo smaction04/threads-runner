@@ -28383,3 +28383,4 @@
 {"step": "token-alert", "why": "스레드 출입 표(THREADS_TOKEN) 기한 2026-12-08: 오늘 끝납니다. 새 표를 받아 넣고 token_expiry.txt 날짜를 고쳐 주세요.", "t": "2026-12-08 08:00:38Z"}
 {"step": "fatal", "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 07:48:42 PST. The current time is Tuesday, 08-Dec-26 00:00:39 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AV3y291km5izbRIKnClN1TI\"}}", "t": "2026-12-08 08:00:39Z"}
 {"step": "token-alert", "why": "스레드 출입 표(THREADS_TOKEN)가 끝나 글이 안 올라갑니다. 새 표를 넣어 주세요.", "t": "2026-12-08 08:00:39Z"}
+{"step": "fatal", "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 07:48:42 PST. The current time is Tuesday, 08-Dec-26 00:10:24 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AFwRGAldM6D7JGWchuGJiYg\"}}", "t": "2026-12-08 08:10:24Z"}
