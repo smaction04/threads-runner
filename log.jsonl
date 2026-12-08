@@ -28428,3 +28428,8 @@
 {"id": 484, "step": "skip", "why": "min gap", "t": "2026-12-08 12:00:40Z"}
 {"id": 489, "step": "skip", "why": "min gap", "t": "2026-12-08 12:00:40Z"}
 {"id": 482, "step": "skip", "why": "min gap", "t": "2026-12-08 12:00:40Z"}
+{"step": "status", "due": [482, 484, 489, 493], "pending": 14, "t": "2026-12-08 12:10:29Z"}
+{"id": 493, "step": "skip", "why": "min gap", "t": "2026-12-08 12:10:29Z"}
+{"id": 484, "step": "skip", "why": "min gap", "t": "2026-12-08 12:10:29Z"}
+{"id": 489, "step": "skip", "why": "min gap", "t": "2026-12-08 12:10:29Z"}
+{"id": 482, "step": "skip", "why": "min gap", "t": "2026-12-08 12:10:29Z"}
