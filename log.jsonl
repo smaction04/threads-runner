@@ -28406,3 +28406,9 @@
 {"step": "fatal", "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 07:48:42 PST. The current time is Tuesday, 08-Dec-26 03:13:10 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AzFMyX7h0ddBpGlt1-gZUM3\"}}", "t": "2026-12-08 11:13:10Z"}
 {"step": "fatal", "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 07:48:42 PST. The current time is Tuesday, 08-Dec-26 03:20:25 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AtsdWmqdOFHw6ss0Mo9eMDN\"}}", "t": "2026-12-08 11:20:25Z"}
 {"step": "fatal", "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 07:48:42 PST. The current time is Tuesday, 08-Dec-26 03:30:32 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AuPzDqZAxFy9-yZz7DU6XR-\"}}", "t": "2026-12-08 11:30:32Z"}
+{"step": "status", "due": [482, 484, 486, 489, 493], "pending": 15, "t": "2026-12-08 11:34:19Z"}
+{"step": "publish-timing", "kind": "post", "gap_sec": 18.1, "attempts": 1, "t": "2026-12-08 11:34:41Z"}
+{"id": 486, "step": "post", "post_id": "18395763448229370", "t": "2026-12-08 11:34:41Z"}
+{"step": "publish-timing", "kind": "reply", "gap_sec": 20.5, "attempts": 1, "t": "2026-12-08 11:35:12Z"}
+{"id": 486, "step": "reply", "reply_id": "18116726153523894", "t": "2026-12-08 11:35:12Z"}
+{"id": 486, "step": "verify", "result": "ok", "url": "https://www.threads.com/@happyday_more/post/Dgr6GgoFumm", "t": "2026-12-08 11:35:12Z"}
