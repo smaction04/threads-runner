@@ -28484,3 +28484,6 @@
 {"step": "status", "due": [482, 489], "pending": 17, "t": "2026-12-08 13:50:23Z"}
 {"id": 489, "step": "skip", "why": "min gap", "t": "2026-12-08 13:50:23Z"}
 {"id": 482, "step": "skip", "why": "min gap", "t": "2026-12-08 13:50:23Z"}
+{"step": "whoami", "username": "happyday_more", "dry": false, "t": "2026-12-08 14:00:41Z"}
+{"step": "status", "due": [482, 489], "pending": 17, "t": "2026-12-08 14:00:41Z"}
+{"id": 489, "step": "skip", "why": "발행 시간대(KST 8~23시) 밖", "t": "2026-12-08 14:00:41Z"}
