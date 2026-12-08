@@ -287,7 +287,43 @@ def alerts(q, now):
     return bad
 
 
+TOKEN_EXPIRY = "token_expiry.txt"
+TOKEN_WARN_DAYS = 5
+TOKEN_DEAD_RE = re.compile(r'"code"\s*:\s*190')
+
+
+def token_alert(key, msg):
+    """출입 표 알림을 한국 시간 하루 한 번(9시 이후)만 보낸다. 보낸 날은 queue.json에 적는다."""
+    now = int(time.time())
+    if kst_hour(now) < 9:
+        return
+    try:
+        with open(Q, encoding="utf-8") as f:
+            q = json.load(f)
+        if q.get(key) == kst_day(now):
+            return
+        save({key: kst_day(now), **{k: v for k, v in q.items() if k != key}})
+    except Exception as e:
+        print("token_alert queue 실패:", type(e).__name__)
+    log(step="token-alert", why=msg)
+    notify(msg)
+
+
+def token_watch():
+    try:
+        exp = datetime.date.fromisoformat(open(TOKEN_EXPIRY, encoding="utf-8").read().strip())
+    except Exception as e:
+        token_alert("token_warn_day", f"출입 표 기한 파일({TOKEN_EXPIRY})을 못 읽었습니다: {type(e).__name__}")
+        return
+    today = datetime.datetime.fromtimestamp(time.time() + KST, datetime.timezone.utc).date()
+    left = (exp - today).days
+    if left <= TOKEN_WARN_DAYS:
+        when = f"{left}일 남았습니다" if left > 0 else ("오늘 끝납니다" if left == 0 else f"{-left}일 전에 끝났습니다")
+        token_alert("token_warn_day", f"스레드 출입 표(THREADS_TOKEN) 기한 {exp}: {when}. 새 표를 받아 넣고 {TOKEN_EXPIRY} 날짜를 고쳐 주세요.")
+
+
 def main():
+    token_watch()
     if os.environ.get("NOTIFY_TEST") == "1":
         notify("알림 시험입니다. 이 메시지가 보이면 서버에서 텔레그램 경고가 정상 작동합니다.")
         print("notify test done")
@@ -447,4 +483,6 @@ if __name__ == "__main__":
         main()
     except Exception as e:
         log(step="fatal", error=str(e)[:300])
+        if TOKEN_DEAD_RE.search(str(e)):
+            token_alert("token_dead_day", "스레드 출입 표(THREADS_TOKEN)가 끝나 글이 안 올라갑니다. 새 표를 넣어 주세요.")
         sys.exit(1)
