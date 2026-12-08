@@ -28616,3 +28616,5 @@
 {"step": "publish-timing", "kind": "reply", "gap_sec": 22.8, "attempts": 1, "t": "2026-12-08 23:01:35Z"}
 {"id": 489, "step": "reply", "reply_id": "18018234623974531", "t": "2026-12-08 23:01:35Z"}
 {"id": 489, "step": "verify", "result": "ok", "url": "https://www.threads.com/@happyday_more/post/DgtIpb5GvEv", "t": "2026-12-08 23:01:36Z"}
+{"step": "status", "due": [482], "pending": 16, "t": "2026-12-08 23:10:23Z"}
+{"id": 482, "step": "skip", "why": "min gap", "t": "2026-12-08 23:10:23Z"}
