@@ -28666,3 +28666,5 @@
 {"id": 497, "step": "verify", "result": "ok", "url": "https://www.threads.com/@happyday_more/post/Dgt1Q-bjjkN", "t": "2026-12-09 05:31:37Z"}
 {"step": "whoami", "username": "happyday_more", "dry": false, "t": "2026-12-09 06:00:37Z"}
 {"step": "status", "due": [], "pending": 12, "t": "2026-12-09 06:00:37Z"}
+{"step": "status", "due": [494], "pending": 12, "t": "2026-12-09 06:30:31Z"}
+{"id": 494, "step": "skip", "why": "daily cap", "t": "2026-12-09 06:30:31Z"}
