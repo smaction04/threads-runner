@@ -28658,3 +28658,9 @@
 {"step": "status", "due": [], "pending": 13, "t": "2026-12-09 04:00:37Z"}
 {"step": "whoami", "username": "happyday_more", "dry": false, "t": "2026-12-09 05:00:38Z"}
 {"step": "status", "due": [], "pending": 13, "t": "2026-12-09 05:00:38Z"}
+{"step": "status", "due": [497], "pending": 13, "t": "2026-12-09 05:30:31Z"}
+{"step": "publish-timing", "kind": "post", "gap_sec": 20.2, "attempts": 1, "t": "2026-12-09 05:30:59Z"}
+{"id": 497, "step": "post", "post_id": "18185926201437812", "t": "2026-12-09 05:30:59Z"}
+{"step": "publish-timing", "kind": "reply", "gap_sec": 25.8, "attempts": 1, "t": "2026-12-09 05:31:37Z"}
+{"id": 497, "step": "reply", "reply_id": "18152767681538277", "t": "2026-12-09 05:31:37Z"}
+{"id": 497, "step": "verify", "result": "ok", "url": "https://www.threads.com/@happyday_more/post/Dgt1Q-bjjkN", "t": "2026-12-09 05:31:37Z"}
