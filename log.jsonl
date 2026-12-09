@@ -28924,3 +28924,10 @@
 {"id": 494, "step": "skip", "why": "발행 시간대(KST 8~23시) 밖", "t": "2026-12-09 22:40:26Z"}
 {"step": "status", "due": [494, 498], "pending": 12, "t": "2026-12-09 22:50:24Z"}
 {"id": 494, "step": "skip", "why": "발행 시간대(KST 8~23시) 밖", "t": "2026-12-09 22:50:24Z"}
+{"step": "whoami", "username": "happyday_more", "dry": false, "t": "2026-12-09 23:00:41Z"}
+{"step": "status", "due": [494, 498], "pending": 12, "t": "2026-12-09 23:00:41Z"}
+{"step": "publish-timing", "kind": "post", "gap_sec": 18.7, "attempts": 1, "t": "2026-12-09 23:01:04Z"}
+{"id": 494, "step": "post", "post_id": "18398532520225867", "t": "2026-12-09 23:01:04Z"}
+{"step": "publish-timing", "kind": "reply", "gap_sec": 21.2, "attempts": 1, "t": "2026-12-09 23:01:35Z"}
+{"id": 494, "step": "reply", "reply_id": "17965762895999775", "t": "2026-12-09 23:01:35Z"}
+{"id": 494, "step": "verify", "result": "ok", "url": "https://www.threads.com/@happyday_more/post/DgvtcfIFtIY", "t": "2026-12-09 23:01:36Z"}
