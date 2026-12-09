@@ -28931,3 +28931,5 @@
 {"step": "publish-timing", "kind": "reply", "gap_sec": 21.2, "attempts": 1, "t": "2026-12-09 23:01:35Z"}
 {"id": 494, "step": "reply", "reply_id": "17965762895999775", "t": "2026-12-09 23:01:35Z"}
 {"id": 494, "step": "verify", "result": "ok", "url": "https://www.threads.com/@happyday_more/post/DgvtcfIFtIY", "t": "2026-12-09 23:01:36Z"}
+{"step": "status", "due": [498], "pending": 11, "t": "2026-12-09 23:10:29Z"}
+{"id": 498, "step": "skip", "why": "min gap", "t": "2026-12-09 23:10:29Z"}
