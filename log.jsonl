@@ -29320,3 +29320,5 @@
 {"step": "whoami", "username": "happyday_more", "dry": false, "t": "2026-12-11 18:00:42Z"}
 {"step": "status", "due": [505, 508], "pending": 17, "t": "2026-12-11 18:00:42Z"}
 {"id": 508, "step": "skip", "why": "발행 시간대(KST 8~23시) 밖", "t": "2026-12-11 18:00:42Z"}
+{"step": "status", "due": [505, 508], "pending": 17, "t": "2026-12-11 18:10:30Z"}
+{"id": 508, "step": "skip", "why": "발행 시간대(KST 8~23시) 밖", "t": "2026-12-11 18:10:30Z"}
