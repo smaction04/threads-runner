@@ -29289,3 +29289,5 @@
 {"id": 508, "step": "skip", "why": "발행 시간대(KST 8~23시) 밖", "t": "2026-12-11 15:40:24Z"}
 {"step": "refill-claude-needed", "pending": 17, "t": "2026-12-11 15:47:13Z"}
 {"step": "refill-alert-sent", "reason": "refill-claude-needed", "telegram": true, "t": "2026-12-11 15:47:14Z"}
+{"step": "status", "due": [505, 508], "pending": 17, "t": "2026-12-11 15:50:24Z"}
+{"id": 508, "step": "skip", "why": "발행 시간대(KST 8~23시) 밖", "t": "2026-12-11 15:50:24Z"}
