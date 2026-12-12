@@ -29471,3 +29471,5 @@
 {"step": "status", "due": [], "pending": 17, "t": "2026-12-12 09:00:35Z"}
 {"step": "whoami", "username": "happyday_more", "dry": false, "t": "2026-12-12 10:00:42Z"}
 {"step": "status", "due": [], "pending": 17, "t": "2026-12-12 10:00:42Z"}
+{"step": "status", "due": [513], "pending": 17, "t": "2026-12-12 10:40:22Z"}
+{"id": 513, "step": "skip", "why": "daily cap", "t": "2026-12-12 10:40:22Z"}
