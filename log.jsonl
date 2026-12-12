@@ -29652,3 +29652,5 @@
 {"id": 513, "step": "verify", "result": "ok", "url": "https://www.threads.com/@happyday_more/post/Dg3b0_8CdNY", "t": "2026-12-12 23:01:36Z"}
 {"step": "status", "due": [509], "pending": 16, "t": "2026-12-12 23:10:22Z"}
 {"id": 509, "step": "skip", "why": "min gap", "t": "2026-12-12 23:10:22Z"}
+{"step": "status", "due": [509], "pending": 16, "t": "2026-12-12 23:20:23Z"}
+{"id": 509, "step": "skip", "why": "min gap", "t": "2026-12-12 23:20:23Z"}
