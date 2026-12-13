@@ -29695,3 +29695,10 @@
 {"step": "refill-claude-needed", "pending": 14, "t": "2026-12-13 03:47:14Z"}
 {"step": "whoami", "username": "happyday_more", "dry": false, "t": "2026-12-13 04:00:36Z"}
 {"step": "status", "due": [], "pending": 14, "t": "2026-12-13 04:00:36Z"}
+{"step": "refill-add", "id": 529, "product": 465, "at": "2026-12-16 10:19", "style": "가치형", "t": "2026-12-13 04:56:42Z"}
+{"step": "refill-add", "id": 530, "product": 443, "at": "2026-12-16 11:30", "style": "전환형", "t": "2026-12-13 04:56:42Z"}
+{"step": "refill-add", "id": 531, "product": 462, "at": "2026-12-16 21:17", "style": "추천형", "t": "2026-12-13 04:56:42Z"}
+{"step": "refill-add", "id": 532, "product": 468, "at": "2026-12-16 22:26", "style": "이야기형", "t": "2026-12-13 04:56:42Z"}
+{"step": "refill-add", "id": 533, "product": 469, "at": "2026-12-16 17:48", "style": "발견형", "t": "2026-12-13 04:56:42Z"}
+{"step": "refill-done", "added": 5, "t": "2026-12-13 04:56:42Z"}
+{"step": "refill-alert-resolved", "reason": "refill-claude-needed", "t": "2026-12-13 04:56:42Z"}
