@@ -29919,3 +29919,10 @@
 {"id": 515, "step": "skip", "why": "발행 시간대(KST 8~23시) 밖", "t": "2026-12-13 22:40:22Z"}
 {"step": "status", "due": [515, 517], "pending": 17, "t": "2026-12-13 22:50:23Z"}
 {"id": 515, "step": "skip", "why": "발행 시간대(KST 8~23시) 밖", "t": "2026-12-13 22:50:23Z"}
+{"step": "whoami", "username": "happyday_more", "dry": false, "t": "2026-12-13 23:00:36Z"}
+{"step": "status", "due": [515, 517], "pending": 17, "t": "2026-12-13 23:00:36Z"}
+{"step": "publish-timing", "kind": "post", "gap_sec": 20.0, "attempts": 1, "t": "2026-12-13 23:01:04Z"}
+{"id": 515, "step": "post", "post_id": "18247289671316684", "t": "2026-12-13 23:01:04Z"}
+{"step": "publish-timing", "kind": "reply", "gap_sec": 25.2, "attempts": 1, "t": "2026-12-13 23:01:40Z"}
+{"id": 515, "step": "reply", "reply_id": "17969427849253157", "t": "2026-12-13 23:01:40Z"}
+{"id": 515, "step": "verify", "result": "ok", "url": "https://www.threads.com/@happyday_more/post/Dg6AnftIx-h", "t": "2026-12-13 23:01:40Z"}
