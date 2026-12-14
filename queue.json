@@ -9686,10 +9686,10 @@
    "at": 1797212460,
    "text": "비 오는 날 거실에 빨래 펼칠 자리 없어 난감 ㅠㅠ\n건조대 고를 땐 펼친 길이랑 접었을 때 폭부터 재 보기\n락앤락 빨래건조대\n후기 1만 개 넘음",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jmTe2rdv1E",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "18128904643925427",
+   "reply_id": "18431271655157030",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 467,
@@ -9697,7 +9697,11 @@
    "style": "가치형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/1025_amir_coupang_oct_80k/07f7/e8d9099d762eba35d90c34e8f4252263aad56b85eb73e4df2426a23d94fc.jpg",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1797213714,
+   "lookup_fail": 0,
+   "posted_at": 1797213742,
+   "reply_tries": 1
   },
   {
    "id": 520,
