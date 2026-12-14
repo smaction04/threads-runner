@@ -9748,10 +9748,10 @@
    "at": 1797243000,
    "text": "이불 속이 서늘해서 잠 안 오는 밤 ㅠㅠ\n매트 고를 땐 빨아 쓸 수 있는지부터 보기\n한일 보나드 탄소매트\n빨아 쓸 수 있는 매트 타입",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jmTcHfXGhM",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "18037663631916928",
+   "reply_id": "18125441977982112",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 464,
@@ -9759,7 +9759,11 @@
    "style": "이야기형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/vendor_inventory/d299/9e6f4136679d918373693cc391621921a72b250348c239410345e3458f69.jpg",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1797289239,
+   "lookup_fail": 0,
+   "posted_at": 1797289263,
+   "reply_tries": 1
   },
   {
    "id": 523,
