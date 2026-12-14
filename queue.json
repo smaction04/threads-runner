@@ -9726,10 +9726,10 @@
    "at": 1797232320,
    "text": "출근길 버스 기다리다 손 꽁꽁 언 날\n핫팩은 몇 개 들었는지, 붙이는지 쥐는지부터 보기\n해피데이 포켓 핫팩\n30개라 가방에 하나씩 넉넉",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jmS6qPupIy",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "18089949797567952",
+   "reply_id": "18136266812490088",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 456,
@@ -9737,7 +9737,11 @@
    "style": "이야기형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/vendor_inventory/5941/0bc3e32adc49cf07d0b74792fbc6b9a00dc1cea2b9695c85b50eda7873c7.jpg",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1797232822,
+   "lookup_fail": 0,
+   "posted_at": 1797232844,
+   "reply_tries": 1
   },
   {
    "id": 522,
