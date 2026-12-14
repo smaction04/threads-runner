@@ -9758,10 +9758,10 @@
    "at": 1797205680,
    "text": "창문 틈으로 찬바람 들어오는 집 다들 어떻게 막아?\n문풍지는 틈 크기 재고 두께 맞추는 게 먼저\n바로문풍지 우레탄 문풍지 9mm\n써본 사람 효과 어땠어?",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jmS7cb9M4W",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "17966713416011290",
+   "reply_id": "17919012840473028",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 457,
@@ -9769,7 +9769,11 @@
    "style": "질문형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/retail/images/838556740196030-aff8575d-e087-46d3-8616-84dbeb6a6db9.jpg",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1797210089,
+   "lookup_fail": 0,
+   "posted_at": 1797210114,
+   "reply_tries": 1
   },
   {
    "id": 524,
