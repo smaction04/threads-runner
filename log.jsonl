@@ -30398,3 +30398,5 @@
 {"step": "refill-add", "id": 548, "product": 499, "at": "2026-12-19 18:08", "style": "추천형", "t": "2026-12-15 16:24:51Z"}
 {"step": "refill-done", "added": 5, "t": "2026-12-15 16:24:51Z"}
 {"step": "refill-alert-resolved", "reason": "refill-claude-needed", "t": "2026-12-15 16:24:51Z"}
+{"step": "status", "due": [525, 526], "pending": 22, "t": "2026-12-15 16:30:32Z"}
+{"id": 526, "step": "skip", "why": "발행 시간대(KST 8~23시) 밖", "t": "2026-12-15 16:30:32Z"}
