@@ -9708,10 +9708,10 @@
    "at": 1797248580,
    "text": "충전 다 될 때까지 기다리다 청소 미룬 적 있지?\n청소기 고를 땐 무선이냐 유선이냐부터 정하기\nLG 싸이킹 진공 청소기\n유선으로 바꿀까 말까",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jmTjFlRSvc",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "18156584389507464",
+   "reply_id": "17936880477424236",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 473,
@@ -9719,7 +9719,11 @@
    "style": "전환형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/retail/images/982281436698685-febba47d-e55b-4f9f-a5b6-a0b086fdd4c9.jpg",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1797292863,
+   "lookup_fail": 0,
+   "posted_at": 1797292888,
+   "reply_tries": 1
   },
   {
    "id": 521,
