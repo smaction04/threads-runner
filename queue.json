@@ -9850,10 +9850,10 @@
    "at": 1797294360,
    "text": "김장 김치 둘 자리 없어서 베란다에 두던 사람?\n김치냉장고는 용량이랑 뚜껑형·스탠드형부터 정하기\nLG 디오스 김치톡톡 217L\n뚜껑형 2도어 방문 설치",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jjCqyiAdUH",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "17928129930447791",
+   "reply_id": "18363362203271733",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 442,
@@ -9861,7 +9861,11 @@
    "style": "전환형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/retail/images/2025/10/22/16/1/f4b067fc-2d4a-417c-9cea-057d0523e287.jpg",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1797296488,
+   "lookup_fail": 0,
+   "posted_at": 1797296511,
+   "reply_tries": 1
   },
   {
    "id": 528,
