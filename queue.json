@@ -9876,10 +9876,10 @@
    "at": 1797313260,
    "text": "바디워시 다 떨어져서 오늘 꼭 사야 하는 날\n바디워시는 향이랑 용량부터 보기\n도브 리밸런싱 바디워시 화이트피치\n후기 3만 4천 개 넘음",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jmS9vxnUJM",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "17997059577120153",
+   "reply_id": "18102372305669799",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 460,
@@ -9887,7 +9887,11 @@
    "style": "공감형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/retail/images/25393815822160-7186437d-43d4-4f84-8009-b96f0d7d6153.jpg",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1797313823,
+   "lookup_fail": 0,
+   "posted_at": 1797313847,
+   "reply_tries": 1
   },
   {
    "id": 529,
