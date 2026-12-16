@@ -9942,10 +9942,10 @@
    "at": 1797423420,
    "text": "수저 짝 안 맞아서 손님 올 때 민망했던 적 ㅋㅋ\n수저세트는 몇 인용인지부터 보기\n퀴진드마망 순수 4인 수저세트\n후기 1만 개 넘음",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jmTa49GAjA",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "18099030938164777",
+   "reply_id": "18099410702173049",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 462,
@@ -9953,7 +9953,11 @@
    "style": "추천형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/retail/images/1739010462316800-503dc751-866c-4371-a207-c3bdf9bf6522.jpg",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1797423622,
+   "lookup_fail": 0,
+   "posted_at": 1797423646,
+   "reply_tries": 1
   },
   {
    "id": 532,
