@@ -9898,10 +9898,10 @@
    "at": 1797383940,
    "text": "주말 아침 햇빛에 눈 떠지는 거 나만 그래? ㅠㅠ\n커튼은 창문 가로·세로 재고 사는 게 먼저\n사라하우스 99.99% 빛차단 암막커튼\n후기 4천 개 넘음",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jmTdt9SVie",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "17916761802569074",
+   "reply_id": "18125145127945736",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 465,
@@ -9909,7 +9909,11 @@
    "style": "질문형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/retail/images/62725410645278-217cbd08-f931-4428-87ec-03aabbc316ff.jpg",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1797384030,
+   "lookup_fail": 0,
+   "posted_at": 1797384055,
+   "reply_tries": 1
   },
   {
    "id": 530,
