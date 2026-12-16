@@ -9978,10 +9978,10 @@
    "at": 1797410880,
    "text": "아침마다 냄비에 계란 삶기 귀찮았는데 이런 게 있더라\n찜기는 한 번에 몇 개 되는지부터 보기\nBear 올스텐 7구 계란찜기\n후기 1만 개 넘음",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jmTgzBgNuS",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "18087015836349615",
+   "reply_id": "18233823361333220",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 469,
@@ -9989,7 +9989,11 @@
    "style": "발견형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/vendor_inventory/32d9/a55c9c6709bb874e4dd87ffcfbeba5fc21e9add44c8e92c3f26e038237d8.jpg",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1797411024,
+   "lookup_fail": 0,
+   "posted_at": 1797411048,
+   "reply_tries": 1
   },
   {
    "id": 534,
