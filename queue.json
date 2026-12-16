@@ -9920,10 +9920,10 @@
    "at": 1797388200,
    "text": "겨울이라 집에만 있으니 공기 답답한 집 있어?\n공기청정기는 우리 집 넓이에 맞는지부터 보기\n위닉스 타워 엣지 공기청정기 43㎡\n후기 1천 4백 개 넘음",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jjCrizfkvA",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "18511566373101391",
+   "reply_id": "18141678994737083",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 443,
@@ -9931,7 +9931,11 @@
    "style": "질문형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/retail/images/66482673039541-f1ec017d-f54f-4e26-b0fb-d4f0f3a6bba5.jpg",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1797388231,
+   "lookup_fail": 0,
+   "posted_at": 1797388260,
+   "reply_tries": 1
   },
   {
    "id": 531,
