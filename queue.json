@@ -10030,10 +10030,10 @@
    "at": 1797505500,
    "text": "저녁 설거지 끝나고 음식물 쓰레기 들고 나가는 거 이제 그만하고 싶은 사람?\n처리기는 하루 나오는 양이랑 놓을 자리부터 보기\n휴렉 음식물 처리기 베로\n후기 2천 개 넘음",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jmThlgsaQK",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "18353611642248126",
+   "reply_id": "18477754669187090",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 470,
@@ -10041,7 +10041,11 @@
    "style": "전환형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/retail/images/74293200639253-99fa2f1c-d4bd-4d82-9214-f3fc92e90925.jpg",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1797505823,
+   "lookup_fail": 0,
+   "posted_at": 1797505846,
+   "reply_tries": 1
   },
   {
    "id": 536,
