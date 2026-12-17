@@ -5636,7 +5636,7 @@
   "reviews": 109,
   "link": "https://link.coupang.com/a/jxXiXfW9KK",
   "tier": "high",
-  "use": true,
+  "use": false,
   "kind": "3D프린터",
   "full_name": "Bambu Lab P1S Combo 뱀부랩 P1SC 콤보 고속 3D프린터 글로벌 버전 덕유항공 국내 AS 보장 뱀부랩 한국 공식서비스센터, Black, P1S 단품 (AMS 미포함)",
   "image": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/vendor_inventory/5a04/6ff47c271f222de8cdcceaa2ffd61ae8ea0ecc24f2e6adfddb50570254e8.png"
@@ -5759,7 +5759,7 @@
   "use": true,
   "kind": "칼세트",
   "full_name": "[쿠진본사] 나이프케어 시즌2 살균건조기 칼갈이 + 칼세트, 올리브그린+칼세트, 나이프케어2",
-  "image": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/vendor_inventory/c808/55583bb964b91cff933321c63d932894c2e8956418bf6aeeb8ae0a0abd4d.jpg"
+  "image": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/vendor_inventory/bc9d/e6fc9ad71e5e7b757d61e28af98196e0c83ac632a5997b1e2e67417085d9.jpg"
  },
  {
   "id": 524,
@@ -5796,5 +5796,17 @@
   "kind": "탄산수제조기",
   "full_name": "딜라이트소다 탄산수제조기, 셰프 화이트",
   "image": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/vendor_inventory/0ee0/0ce1e4d0f900da4c40844cb040299c20b2d5d024c8eb28950ea7edfcaff0.jpg"
+ },
+ {
+  "id": 527,
+  "name": "에버홈 두유제조기 1.2L",
+  "price": 105611,
+  "reviews": 4991,
+  "link": "https://link.coupang.com/a/jxYIV3ep08",
+  "tier": "high",
+  "use": true,
+  "kind": "두유제조기",
+  "full_name": "에버홈 두유제조기 1.2L, EV-DU7000",
+  "image": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/retail/images/2025/03/28/14/2/5227c7a4-c533-47f3-a16c-9f586c6ffee4.jpg"
  }
 ]
