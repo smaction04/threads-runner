@@ -5612,7 +5612,7 @@
   "reviews": 501,
   "link": "https://link.coupang.com/a/jxXhnCd0GO",
   "tier": "high",
-  "use": true,
+  "use": false,
   "kind": "유아전동차",
   "full_name": "대호토이즈 벤츠 NEW GTR AMG 유아전동차, 화이트, 1개",
   "image": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/retail/images/110393363007741-3a3bf5c5-60da-4577-a96c-78507bade948.jpg"
@@ -5631,7 +5631,7 @@
  },
  {
   "id": 513,
-  "name": "뱀부랩 P1S 콤보 3D프린터",
+  "name": "뱀부랩 P1S 3D프린터",
   "price": 549000,
   "reviews": 109,
   "link": "https://link.coupang.com/a/jxXiXfW9KK",
@@ -5759,7 +5759,7 @@
   "use": true,
   "kind": "칼세트",
   "full_name": "[쿠진본사] 나이프케어 시즌2 살균건조기 칼갈이 + 칼세트, 올리브그린+칼세트, 나이프케어2",
-  "image": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/vendor_inventory/bc9d/e6fc9ad71e5e7b757d61e28af98196e0c83ac632a5997b1e2e67417085d9.jpg"
+  "image": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/vendor_inventory/c808/55583bb964b91cff933321c63d932894c2e8956418bf6aeeb8ae0a0abd4d.jpg"
  },
  {
   "id": 524,
@@ -5771,7 +5771,7 @@
   "use": true,
   "kind": "반려견방석",
   "full_name": "EHEYCIGA 메모리폼 함유 오르토페딕 반려견 방석 사계절용 푹신하고 편안한 강아지 소파, 1개, 베이지색",
-  "image": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/vendor_inventory/f8c3/a0fca4e41aebbf838e4ea31e18fc058a567aca393b103838e0f4048b292f.png"
+  "image": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/vendor_inventory/af10/6b8b0d0538736e171c8acfab17bb0dcb3428417051ac3adc5582fd92d56c.jpg"
  },
  {
   "id": 525,
@@ -5784,5 +5784,17 @@
   "kind": "만년필",
   "full_name": "LAMY 사파리 만년필 패키지 + 하드케이스 + 리플렛, F, 차콜블랙",
   "image": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/retail/images/1749296728907758-c7ab6283-90b3-4850-9afe-37abcf5be57a.jpg"
+ },
+ {
+  "id": 526,
+  "name": "딜라이트소다 탄산수제조기",
+  "price": 117890,
+  "reviews": 281,
+  "link": "https://link.coupang.com/a/jxYph5Evvw",
+  "tier": "high",
+  "use": true,
+  "kind": "탄산수제조기",
+  "full_name": "딜라이트소다 탄산수제조기, 셰프 화이트",
+  "image": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/vendor_inventory/0ee0/0ce1e4d0f900da4c40844cb040299c20b2d5d024c8eb28950ea7edfcaff0.jpg"
  }
 ]
