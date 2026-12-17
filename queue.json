@@ -10084,10 +10084,10 @@
    "at": 1797475020,
    "text": "퇴직하시는 팀장님 송별회 체크: 꽃·편지·감사패\n감사패는 새길 글자 수랑 받는 날짜부터 맞추기\nES 크리스탈 감사패\n후기 500개 넘음",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jsQMKkYlxY",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "18139582732671113",
+   "reply_id": "18000552534115943",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 482,
@@ -10095,7 +10095,11 @@
    "style": "체크리스트형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/vendor_inventory/5211/d199a32508ca4317d34d8ead2ce33e434e606cda4a1ad9057e78fd8c1222.jpg",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1797475229,
+   "lookup_fail": 0,
+   "posted_at": 1797475251,
+   "reply_tries": 1
   },
   {
    "id": 539,
