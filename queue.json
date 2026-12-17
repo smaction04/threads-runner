@@ -10074,10 +10074,10 @@
    "at": 1797512940,
    "text": "회사 책상에 둘 컵 찾다가 머그컵 깨 먹은 날 ㅋㅋ\n텀블러는 용량이랑 뚜껑 모양부터 보기\n스타벅스 나수 하우스 텀블러\n후기 100개 넘음",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jsQKvwdE5s",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "18109003502022492",
+   "reply_id": "17961183777322741",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 479,
@@ -10085,7 +10085,11 @@
    "style": "이야기형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/vendor_inventory/image_audit/prod/cff59870-27d6-47a1-9956-e525f847f075_fixing_v2.png",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1797513023,
+   "lookup_fail": 0,
+   "posted_at": 1797513042,
+   "reply_tries": 1
   },
   {
    "id": 538,
