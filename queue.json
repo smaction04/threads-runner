@@ -10044,10 +10044,10 @@
    "at": 1797470280,
    "text": "팩 한 장씩 사는 거랑 30장 묶음, 다들 어떻게 사?\n마스크팩은 몇 장인지·몇 종류인지부터 보기\n메디힐 마스크팩 3종 30개\n후기 5만 개 넘음",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jmTahOOAhg",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "18100307366158829",
+   "reply_id": "18120300923024048",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 461,
@@ -10055,7 +10055,11 @@
    "style": "비교형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/retail/images/28689767991401-1acd7a7c-bf89-4aa1-a2cf-2b4ce01e41ea.png",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1797470439,
+   "lookup_fail": 0,
+   "posted_at": 1797470462,
+   "reply_tries": 1
   },
   {
    "id": 537,
