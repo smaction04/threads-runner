@@ -10190,10 +10190,10 @@
    "at": 1797549660,
    "text": "새해 일정 적을 데 없어서 폰 메모만 뒤지는 12월 말 ㅠㅠ\n탁상달력은 칸 크기랑 놓을 책상 자리부터 보기\n모닝글로리 2027 탁상달력\n후기 500개 넘음",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jsQNueA2wK",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "17897184246685818",
+   "reply_id": "18141754820494182",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 483,
@@ -10201,7 +10201,11 @@
    "style": "계절형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/retail/images/367035327198960-00268d63-ced9-4ce5-ae40-2d718411df96.jpg",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1797550241,
+   "lookup_fail": 0,
+   "posted_at": 1797550264,
+   "reply_tries": 1
   },
   {
    "id": 544,
