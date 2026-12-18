@@ -10154,10 +10154,10 @@
    "at": 1797562140,
    "text": "보일러 돌기 전 거실 추운 아침, 다들 뭐 틀어? ㅠㅠ\n히터는 쓰는 방 크기랑 소비전력부터 보기\n홈플래닛 컨벡션 히터\n후기 7천 개 넘음",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jmTefG2j8K",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "17929082925445894",
+   "reply_id": "18357670741281668",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 466,
@@ -10165,7 +10165,11 @@
    "style": "질문형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/retail/images/4263455229786188-38839181-a2b0-4095-b618-d1aa9b743c9d.jpg",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1797562227,
+   "lookup_fail": 0,
+   "posted_at": 1797562251,
+   "reply_tries": 1
   },
   {
    "id": 542,
