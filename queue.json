@@ -10140,10 +10140,10 @@
    "at": 1797594540,
    "text": "니트 걸어 뒀다가 어깨에 뿔 튀어나와서 못 입은 적 있어?\n옷걸이는 몇 개 묶음인지랑 옷 어깨 폭부터 보기\n코멧 어깨뿔방지 옷걸이 30개\n후기 5만 개 넘음",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jmS8JdBpWS",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "18028733051710718",
+   "reply_id": "17999789946025243",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 459,
@@ -10151,7 +10151,11 @@
    "style": "질문형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/retail/images/61632347545112-f0d7f24d-0974-4d7b-86c9-88cb2ebaba59.jpg",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1797594628,
+   "lookup_fail": 0,
+   "posted_at": 1797594650,
+   "reply_tries": 1
   },
   {
    "id": 541,
