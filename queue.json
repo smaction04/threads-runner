@@ -10118,10 +10118,10 @@
    "at": 1797583140,
    "text": "야근하고 와서 반찬 데우는데 접시가 안에서 걸려 멈춘 날 ㅋㅋ\n전자레인지는 안쪽 크기(리터)랑 놓을 자리부터 재 보기\n쿠쿠 무회전 전자레인지 23L\n후기 4천 개 넘음",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jmTh6VV60i",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "18038388434855819",
+   "reply_id": "18118966592035757",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 471,
@@ -10129,7 +10129,11 @@
    "style": "이야기형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/vendor_inventory/c8f9/51c2ac829a6abb410c6e45fd96b46d5901bd69c3d4a66acb9d4d3d50fb59.png",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1797583226,
+   "lookup_fail": 0,
+   "posted_at": 1797583251,
+   "reply_tries": 1
   },
   {
    "id": 540,
