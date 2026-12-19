@@ -10294,10 +10294,10 @@
    "at": 1797688260,
    "text": "하루 종일 서 있던 날 반신욕 하고 싶은데 욕조 없는 집 있어? ㅠㅠ\n이동식 욕조는 욕실 바닥 크기랑 물 빼는 자리부터 재 보기\n코멧 홈 스파 욕조\n후기 7천 개 넘음",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jvuECjcgQ8",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "17982007604929010",
+   "reply_id": "18257691256308917",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 497,
@@ -10305,7 +10305,11 @@
    "style": "가치형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/retail/images/131631521269428-2b4372f2-a2c7-4566-9bae-0ca1f53297e5.jpg",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1797721253,
+   "lookup_fail": 0,
+   "posted_at": 1797721276,
+   "reply_tries": 1
   },
   {
    "id": 548,
