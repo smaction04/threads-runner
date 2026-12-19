@@ -30723,3 +30723,7 @@
 {"step": "refill-add", "id": 563, "product": 503, "at": "2026-12-22 15:21", "style": "한줄형", "t": "2026-12-19 04:45:43Z"}
 {"step": "refill-done", "added": 5, "t": "2026-12-19 04:45:43Z"}
 {"step": "refill-alert-resolved", "reason": "refill-claude-needed", "t": "2026-12-19 04:45:43Z"}
+{"step": "style-fix", "id": 559, "from": "가치형", "to": "계절형", "t": "2026-12-19 04:49:09Z"}
+{"step": "style-fix", "id": 561, "from": "공감형", "to": "질문형", "t": "2026-12-19 04:49:09Z"}
+{"step": "style-fix", "id": 562, "from": "전환형", "to": "질문형", "t": "2026-12-19 04:49:09Z"}
+{"step": "style-fix", "id": 563, "from": "한줄형", "to": "공감형", "t": "2026-12-19 04:49:09Z"}
