@@ -30730,3 +30730,4 @@
 {"step": "text-fix", "id": 560, "why": "555 연말 가족 장면과 3일 안 겹침(정후)", "t": "2026-12-19 04:51:20Z"}
 {"step": "whoami", "username": "happyday_more", "dry": false, "t": "2026-12-19 05:00:39Z"}
 {"step": "status", "due": [], "pending": 19, "t": "2026-12-19 05:00:39Z"}
+{"step": "refill-skip", "pending": 19, "t": "2026-12-19 05:04:50Z"}
