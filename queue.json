@@ -10228,10 +10228,10 @@
    "at": 1797654240,
    "text": "어릴 때 가방에 달고 다니던 다마고치, 아직 나오는 거 알아?\n선물할 땐 색이랑 어떤 버전인지부터 보기\n다마고치 파라다이스\n후기 170개 넘음",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jvuCeoLvAO",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "18133673204483214",
+   "reply_id": "17890658076504710",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 494,
@@ -10239,7 +10239,11 @@
    "style": "전환형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/retail/images/2025/07/09/11/7/3c80acbe-75d0-4325-a88d-6cb4a27acbb7.jpg",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1797654633,
+   "lookup_fail": 0,
+   "posted_at": 1797654655,
+   "reply_tries": 1
   },
   {
    "id": 545,
