@@ -10308,10 +10308,10 @@
    "at": 1797671280,
    "text": "캠핑 가서 커피 타려는데 컵을 하나도 안 챙겨 온 날 ㅋㅋ\n종이컵은 용량(ml)이랑 몇 개 들었는지부터 보기\n탐사 종이컵 185ml 1000개\n후기 11만 개 넘음",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jvuF8Frhfg",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "17968169289253314",
+   "reply_id": "17920856871555304",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 499,
@@ -10319,7 +10319,11 @@
    "style": "추천형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/1025_amir_coupang_oct_80k/f7b6/4aa098afb2e7d3bc8f02de8f6384772771cab4e73f975f50f0d62df2234e.jpg",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1797671428,
+   "lookup_fail": 0,
+   "posted_at": 1797671450,
+   "reply_tries": 1
   },
   {
    "id": 549,
