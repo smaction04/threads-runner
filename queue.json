@@ -10250,10 +10250,10 @@
    "at": 1797680160,
    "text": "생수 묶음 들고 계단 올라오다 팔 빠질 뻔한 날\n정수기는 놓을 자리 크기랑 필터 바꾸는 주기부터 보기\nSK매직 무전원 정수기 미니\n후기 1천 개 넘음",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jsQOe720lg",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "18092507675552242",
+   "reply_id": "18117697016231164",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 484,
@@ -10261,7 +10261,11 @@
    "style": "이야기형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/retail/images/286207206998313-26552906-8216-4ccf-a41d-193f8ad7819f.jpg",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1797680426,
+   "lookup_fail": 0,
+   "posted_at": 1797680448,
+   "reply_tries": 1
   },
   {
    "id": 546,
