@@ -10396,10 +10396,10 @@
    "at": 1797751260,
    "text": "세면대 밑에 둘 데가 없어서 휴지랑 세제가 바닥에 굴러다니던 욕실 ㅠㅠ\n세면대는 욕실 폭부터 재고 하부장 크기 맞추기\nLarry 하부장 일체형 세면대\n후기 100개 넘음",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jvuy8oOWaH",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "18034841894874060",
+   "reply_id": "18100337900250010",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 490,
@@ -10407,7 +10407,11 @@
    "style": "이야기형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/vendor_inventory/6877/2babf8ac04ad2eb2347af2008bad86a8cd29b5b6ea8cf1d5e745c884227b.jpg",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1797751834,
+   "lookup_fail": 0,
+   "posted_at": 1797751858,
+   "reply_tries": 1
   },
   {
    "id": 553,
