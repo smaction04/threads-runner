@@ -10338,10 +10338,10 @@
    "at": 1797755520,
    "text": "연말 모임 옷 고르다 결국 또 청바지로 돌아가는 사람? ㅋㅋ\n니트 원피스는 기장이랑 비침 있는지 후기 사진부터 보기\n루나걸 마젤 브이 니트 원피스\n후기 1천 개 넘음",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jvuAGK4oOy",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "18080133272784801",
+   "reply_id": "18021883964979081",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 492,
@@ -10349,7 +10349,11 @@
    "style": "전환형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/vendor_inventory/2698/3795ba15ab12989137bb238771a97ea08dd7b941b477dbc056ce8a39f8e7.jpg",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1797756041,
+   "lookup_fail": 0,
+   "posted_at": 1797756064,
+   "reply_tries": 1
   },
   {
    "id": 550,
