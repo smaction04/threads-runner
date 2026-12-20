@@ -31039,3 +31039,6 @@
 {"step": "refill-claude-needed", "pending": 11, "t": "2026-12-20 15:47:16Z"}
 {"step": "status", "due": [551], "pending": 11, "t": "2026-12-20 15:50:25Z"}
 {"id": 551, "step": "skip", "why": "발행 시간대(KST 8~23시) 밖", "t": "2026-12-20 15:50:25Z"}
+{"step": "whoami", "username": "happyday_more", "dry": false, "t": "2026-12-20 16:00:41Z"}
+{"step": "status", "due": [551], "pending": 11, "t": "2026-12-20 16:00:41Z"}
+{"id": 551, "step": "skip", "why": "발행 시간대(KST 8~23시) 밖", "t": "2026-12-20 16:00:41Z"}
