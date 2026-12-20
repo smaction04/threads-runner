@@ -10356,10 +10356,10 @@
    "at": 1797731340,
    "text": "주말 아침 주스 만들려다 씻을 거 생각에 과일 다시 넣은 날 ㄷㄷ\n착즙기는 넣는 입구 크기랑 씻을 부품 개수부터 보기\n휴롬 착즙기 H400\n후기 5천 개 넘음",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jvuv2oJN6q",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "18027464246938321",
+   "reply_id": "18121266839025995",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 486,
@@ -10367,7 +10367,11 @@
    "style": "가치형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/vendor_inventory/bf78/1fdf4c77c02dd03748486300da7d564e005b10a667d31eeabb21f3037cff.jpg",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1797731427,
+   "lookup_fail": 0,
+   "posted_at": 1797731450,
+   "reply_tries": 1
   },
   {
    "id": 551,
