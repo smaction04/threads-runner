@@ -10470,10 +10470,10 @@
    "at": 1797823140,
    "text": "연말에 부모님 댁 가는데 빈손이라 애매한 날\n기초세트는 몇 종 구성인지랑 피부 타입부터 보기\n설화수 탄력 3종 세트\n이것저것 고르기 어려우면 이런 세트가 무난한 편",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jjCmGsYake",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "18125373320053020",
+   "reply_id": "17908503825611603",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 437,
@@ -10481,7 +10481,11 @@
    "style": "이야기형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/retail/images/599620146374208-0e5fb283-b4ac-495b-90fb-b5011a7338d2.jpg",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1797823227,
+   "lookup_fail": 0,
+   "posted_at": 1797823252,
+   "reply_tries": 1
   },
   {
    "id": 556,
