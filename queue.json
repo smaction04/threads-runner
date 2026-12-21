@@ -10448,10 +10448,10 @@
    "at": 1797813240,
    "text": "출근 준비 다 했는데 뿌릴 향 없어서 그냥 나가는 사람?\n향수는 용량(ml)이랑 향 계열부터 보기\n페라가모 인칸토 참, 현관 앞에 두고 나갈 때 한 번\n이 향 아는 사람 있어?",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jxXdwDLYDk",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "18403233679162147",
+   "reply_id": "18112454452955015",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 506,
@@ -10459,7 +10459,11 @@
    "style": "가치형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/retail/images/103861208384670-cdb02992-68e7-4fc7-a247-1dd1e8dd09aa.jpg",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1797813624,
+   "lookup_fail": 0,
+   "posted_at": 1797813649,
+   "reply_tries": 1
   },
   {
    "id": 555,
