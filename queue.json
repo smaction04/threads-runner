@@ -10536,10 +10536,10 @@
    "at": 1797861240,
    "text": "겨울밤 귤이랑 군고구마 먹고 이 사이 낀 거 나만 신경 쓰여? ㅠㅠ\n치실은 길이(m)랑 몇 개 묶음인지부터 보기\n오랄비 왁스 치실 3개 묶음, 집·가방에 하나씩\n다들 치실 챙겨?",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jvuIrtk2Tc",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "18129027959304827",
+   "reply_id": "17907309978376951",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 502,
@@ -10547,7 +10547,11 @@
    "style": "계절형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/retail/images/129565325886577-a53baa01-cd4f-40e4-937a-537117498124.jpg",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1797894043,
+   "lookup_fail": 0,
+   "posted_at": 1797894069,
+   "reply_tries": 1
   },
   {
    "id": 559,
