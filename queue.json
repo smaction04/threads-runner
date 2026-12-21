@@ -10510,10 +10510,10 @@
    "at": 1797837060,
    "text": "퇴근하고 게 먹고 싶은데 수산시장 갈 엄두 안 나는 날 ㄷㄷ\n홍게는 무게(kg)랑 몇 마리 들었는지부터 보기\n통큰수산 연지홍게 3kg, 시장 대신 상자로 받는 쪽\n다들 게는 어디서 사?",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jxXe3CN8ma",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "18090835160773732",
+   "reply_id": "18134263633861402",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 508,
@@ -10521,7 +10521,11 @@
    "style": "전환형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/vendor_inventory/84a6/18b98a6b037e0aa96173b2f8ddf11ddbf2d588104e03b4ac19decb361a1e.jpg",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1797837626,
+   "lookup_fail": 0,
+   "posted_at": 1797837649,
+   "reply_tries": 1
   },
   {
    "id": 558,
