@@ -10492,10 +10492,10 @@
    "at": 1797848580,
    "text": "쌀 포대 집게 풀려서 싱크대 밑에 쌀 쏟은 날 ㅋㅋ\n쌀통은 몇 kg 들어가는지랑 놓을 자리부터 재 보기\n락앤락 쌀통이라는 게 따로 있더라\n이런 거 다들 알았어?",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jvuDPO2jCK",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "18110358974457747",
+   "reply_id": "18076847081498000",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 496,
@@ -10503,7 +10503,11 @@
    "style": "발견형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/retail/images/351343806765279-ed7b5f69-03b7-47b5-a86c-5d452b190d1e.jpg",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1797849032,
+   "lookup_fail": 0,
+   "posted_at": 1797849056,
+   "reply_tries": 1
   },
   {
    "id": 557,
