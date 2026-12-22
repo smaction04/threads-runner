@@ -31521,3 +31521,10 @@
 {"id": 559, "step": "skip", "why": "발행 시간대(KST 8~23시) 밖", "t": "2026-12-22 22:40:27Z"}
 {"step": "status", "due": [559], "pending": 1, "t": "2026-12-22 22:50:27Z"}
 {"id": 559, "step": "skip", "why": "발행 시간대(KST 8~23시) 밖", "t": "2026-12-22 22:50:27Z"}
+{"step": "whoami", "username": "happyday_more", "dry": false, "t": "2026-12-22 23:00:41Z"}
+{"step": "status", "due": [559], "pending": 1, "t": "2026-12-22 23:00:41Z"}
+{"step": "publish-timing", "kind": "post", "gap_sec": 19.2, "attempts": 1, "t": "2026-12-22 23:01:05Z"}
+{"id": 559, "step": "post", "post_id": "18406545532166704", "t": "2026-12-22 23:01:05Z"}
+{"step": "publish-timing", "kind": "reply", "gap_sec": 25.2, "attempts": 1, "t": "2026-12-22 23:01:41Z"}
+{"id": 559, "step": "reply", "reply_id": "18183746908484338", "t": "2026-12-22 23:01:41Z"}
+{"id": 559, "step": "verify", "result": "ok", "url": "https://www.threads.com/@happyday_more/post/DhRLx4Nn9nT", "t": "2026-12-22 23:01:41Z"}

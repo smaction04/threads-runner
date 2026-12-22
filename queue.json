@@ -10558,10 +10558,10 @@
    "at": 1797947040,
    "text": "트렁크에 체인 없이 스키장 가다 휴게소에서 급하게 찾은 날 ㄷㄷ\n체인은 내 차 타이어 크기(인치)에 맞는지부터 보기\n태영 자동 우레탄 스노우체인\n후기 400개 넘음",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jxXehhzoku",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "18406545532166704",
+   "reply_id": "18183746908484338",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 507,
@@ -10569,7 +10569,11 @@
    "style": "계절형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/vendor_inventory/8250/7ce80694f80c8aef2b29b18363efe46ab0a2b1016483bdc53a1e41735bb8.jpg",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1797980441,
+   "lookup_fail": 0,
+   "posted_at": 1797980465,
+   "reply_tries": 1
   },
   {
    "id": 560,
