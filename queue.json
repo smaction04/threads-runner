@@ -10638,10 +10638,10 @@
    "at": 1797920460,
    "text": "빵 만들다 '설탕 30g' 보고 숟가락으로 대충 넣은 날 ㅋㅋ\n저울은 최대 몇 kg까지 재는지랑 단위(g)부터 보기\n홈플래닛 디지털 주방저울\n후기 4만 개 넘음",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jvuJc8wT4S",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "18153034063491260",
+   "reply_id": "18121692986012042",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 503,
@@ -10649,7 +10649,11 @@
    "style": "공감형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/retail/images/18729388757488-1b49d1fe-0678-4996-83e9-e9724f137255.jpg",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1797921035,
+   "lookup_fail": 0,
+   "posted_at": 1797921056,
+   "reply_tries": 1
   }
  ]
 }
