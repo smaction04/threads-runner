@@ -31391,3 +31391,4 @@
 {"step": "status", "due": [], "pending": 1, "t": "2026-12-22 11:00:44Z"}
 {"step": "whoami", "username": "happyday_more", "dry": false, "t": "2026-12-22 12:00:43Z"}
 {"step": "status", "due": [], "pending": 1, "t": "2026-12-22 12:00:43Z"}
+{"step": "refill-claude-needed", "pending": 1, "t": "2026-12-22 12:47:22Z"}
