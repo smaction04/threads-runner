@@ -10576,10 +10576,10 @@
    "at": 1797914040,
    "text": "쉬는 날 일주일 반찬 몰아 만드는데 화구 하나라 냄비 차례 기다린 날 ㄷㄷ\n인덕션은 화구 수랑 놓을 자리 폭부터 재 보기\n쿠첸 3구 인덕션\n후기 2천 개 넘음",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jmTiSNrA0y",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "17980438593183277",
+   "reply_id": "18137396179744833",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 472,
@@ -10587,7 +10587,11 @@
    "style": "이야기형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/vendor_inventory/a23e/1058d1e9b5d54fbaa425e77fbade5129ab478dd88df0fba1f88fd21d4aed.jpg",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1797914441,
+   "lookup_fail": 0,
+   "posted_at": 1797914465,
+   "reply_tries": 1
   },
   {
    "id": 561,
