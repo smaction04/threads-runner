@@ -10620,10 +10620,10 @@
    "at": 1797927180,
    "text": "자취방에 친구들 놀러 왔는데 다들 폰만 보는 밤, 뭐 하고 놀아?\n보드게임은 몇 명까지 하는지랑 한 판 시간부터 보기\n루미큐브 클래식\n후기 1만 7천 개 넘음",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jxXlsHY9Js",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "18139480957679428",
+   "reply_id": "17966617800000555",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 516,
@@ -10631,7 +10631,11 @@
    "style": "질문형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/1025_amir_coupang_oct_80k/5acd/1e615f6952be3ef3b338eacb59b4a49d5b4a0085f064bdd40f3f90a491bf.jpg",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1797927629,
+   "lookup_fail": 0,
+   "posted_at": 1797927652,
+   "reply_tries": 1
   },
   {
    "id": 563,
