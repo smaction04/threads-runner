@@ -10668,10 +10668,10 @@
    "at": 1798027500,
    "text": "야식 냉동 치킨 전자레인지에 돌렸더니 눅눅해진 밤 ㅠㅠ\n에어프라이어는 바스켓 용량(L)이랑 안이 보이는지부터 보기\n닌자 유리 에어프라이어 3.8L+1.4L 세트\n후기 700개 넘음",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jmTkrE5ERM",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "18138553921829564",
+   "reply_id": "17935946007426927",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 474,
@@ -10679,7 +10679,11 @@
    "style": "공감형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/retail/images/2026/06/02/17/4/862bc5a2-a861-4763-b37d-f2fa0de54951.jpg",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1798027848,
+   "lookup_fail": 0,
+   "posted_at": 1798027870,
+   "reply_tries": 1
   },
   {
    "id": 565,
