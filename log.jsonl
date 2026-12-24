@@ -31645,3 +31645,7 @@
 {"step": "refill-add", "id": 586, "product": 536, "at": "2026-12-27 16:17", "style": "발견형", "t": "2026-12-24 03:38:39Z"}
 {"step": "refill-done", "added": 20, "t": "2026-12-24 03:38:39Z"}
 {"step": "refill-alert-resolved", "reason": "refill-claude-needed", "t": "2026-12-24 03:38:39Z"}
+{"step": "text-fix", "id": 574, "why": "정후 검수 반영", "t": "2026-12-24 03:44:25Z"}
+{"step": "text-fix", "id": 568, "why": "정후 검수 반영", "t": "2026-12-24 03:44:25Z"}
+{"step": "text-fix", "id": 584, "why": "정후 검수 반영", "t": "2026-12-24 03:44:25Z"}
+{"step": "text-fix", "id": 579, "why": "정후 검수 반영", "t": "2026-12-24 03:44:25Z"}
