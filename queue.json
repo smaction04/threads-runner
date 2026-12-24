@@ -10814,10 +10814,10 @@
    "at": 1798106040,
    "text": "니트 벗을 때마다 머리 붕 뜨고 따끔한 거 나만 그래? ㅠㅠ\n정전기 스프레이는 몇 개 들었는지랑 한 개 용량부터 보기\n리빙굿 정전기방지 스프레이 8개\n현관이랑 가방에 하나씩 두는 중",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jIjRQuIkSa",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "18124163252519059",
+   "reply_id": "17917549032577184",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 530,
@@ -10825,7 +10825,11 @@
    "style": "질문형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/vendor_inventory/3729/122f54ce827cbea83f04ca8b0e81303070f48cd8b9b649cdd106601b8702.jpg",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1798106442,
+   "lookup_fail": 0,
+   "posted_at": 1798106465,
+   "reply_tries": 1
   },
   {
    "id": 572,
