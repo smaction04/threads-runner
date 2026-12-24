@@ -10752,10 +10752,10 @@
    "at": 1798102020,
    "text": "회사 행사 가기 전 체크: 셔츠·구두·넥타이\n넥타이는 폭이랑 길이 맞추는 방식부터 보기\n엠스코프 자동 넥타이\n매는 법 매번 영상 찾아보는 사람한테 ㅋㅋ",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jIjxo8R9eS",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "18145313188777375",
+   "reply_id": "17893857462478426",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 528,
@@ -10763,7 +10763,11 @@
    "style": "체크리스트형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/retail/images/253414117824070-cdcb244a-2501-402f-8c9e-503798db97bc.png",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1798102227,
+   "lookup_fail": 0,
+   "posted_at": 1798102250,
+   "reply_tries": 1
   },
   {
    "id": 569,
