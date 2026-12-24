@@ -31623,3 +31623,25 @@
 {"step": "status", "due": [], "pending": 0, "t": "2026-12-24 02:00:39Z"}
 {"step": "whoami", "username": "happyday_more", "dry": false, "t": "2026-12-24 03:00:43Z"}
 {"step": "status", "due": [], "pending": 0, "t": "2026-12-24 03:00:43Z"}
+{"step": "refill-add", "id": 567, "product": 491, "at": "2026-12-24 22:28", "style": "가치형", "t": "2026-12-24 03:38:39Z"}
+{"step": "refill-add", "id": 568, "product": 528, "at": "2026-12-24 17:47", "style": "체크리스트형", "t": "2026-12-24 03:38:39Z"}
+{"step": "refill-add", "id": 569, "product": 518, "at": "2026-12-24 20:52", "style": "이야기형", "t": "2026-12-24 03:38:39Z"}
+{"step": "refill-add", "id": 570, "product": 509, "at": "2026-12-24 15:40", "style": "전환형", "t": "2026-12-24 03:38:39Z"}
+{"step": "refill-add", "id": 571, "product": 530, "at": "2026-12-24 18:54", "style": "질문형", "t": "2026-12-24 03:38:39Z"}
+{"step": "refill-add", "id": 572, "product": 521, "at": "2026-12-25 21:37", "style": "가치형", "t": "2026-12-24 03:38:39Z"}
+{"step": "refill-add", "id": 573, "product": 531, "at": "2026-12-25 17:33", "style": "공감형", "t": "2026-12-24 03:38:39Z"}
+{"step": "refill-add", "id": 574, "product": 510, "at": "2026-12-25 10:30", "style": "전환형", "t": "2026-12-24 03:38:39Z"}
+{"step": "refill-add", "id": 575, "product": 524, "at": "2026-12-25 09:30", "style": "이야기형", "t": "2026-12-24 03:38:39Z"}
+{"step": "refill-add", "id": 576, "product": 532, "at": "2026-12-25 15:45", "style": "발견형", "t": "2026-12-24 03:38:39Z"}
+{"step": "refill-add", "id": 577, "product": 525, "at": "2026-12-26 19:34", "style": "가치형", "t": "2026-12-24 03:38:39Z"}
+{"step": "refill-add", "id": 578, "product": 512, "at": "2026-12-26 22:16", "style": "전환형", "t": "2026-12-24 03:38:39Z"}
+{"step": "refill-add", "id": 579, "product": 533, "at": "2026-12-26 13:40", "style": "추천형", "t": "2026-12-24 03:38:39Z"}
+{"step": "refill-add", "id": 580, "product": 529, "at": "2026-12-26 16:28", "style": "이야기형", "t": "2026-12-24 03:38:39Z"}
+{"step": "refill-add", "id": 581, "product": 534, "at": "2026-12-26 12:24", "style": "발견형", "t": "2026-12-24 03:38:39Z"}
+{"step": "refill-add", "id": 582, "product": 514, "at": "2026-12-27 11:21", "style": "가치형", "t": "2026-12-24 03:38:39Z"}
+{"step": "refill-add", "id": 583, "product": 535, "at": "2026-12-27 12:33", "style": "한줄형", "t": "2026-12-24 03:38:39Z"}
+{"step": "refill-add", "id": 584, "product": 538, "at": "2026-12-27 17:30", "style": "전환형", "t": "2026-12-24 03:38:39Z"}
+{"step": "refill-add", "id": 585, "product": 515, "at": "2026-12-27 22:14", "style": "이야기형", "t": "2026-12-24 03:38:39Z"}
+{"step": "refill-add", "id": 586, "product": 536, "at": "2026-12-27 16:17", "style": "발견형", "t": "2026-12-24 03:38:39Z"}
+{"step": "refill-done", "added": 20, "t": "2026-12-24 03:38:39Z"}
+{"step": "refill-alert-resolved", "reason": "refill-claude-needed", "t": "2026-12-24 03:38:39Z"}
