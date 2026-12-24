@@ -10774,10 +10774,10 @@
    "at": 1798113120,
    "text": "주말에 동네 뒷산 내려오다 무릎 시큰했던 날\n등산스틱은 접었을 때 길이랑 무게부터 보기\n트렉스타 3단 등산스틱 2p\n두 개 한 세트라 같이 가는 사람이랑 나눠 쓰기",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jxXnVoirjo",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "18125814862757168",
+   "reply_id": "18092768429312830",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 518,
@@ -10785,7 +10785,11 @@
    "style": "이야기형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/retail/images/937704903124773-e6a8bd06-120e-425c-9a82-94c36a20bdf3.jpg",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1798113643,
+   "lookup_fail": 0,
+   "posted_at": 1798113661,
+   "reply_tries": 1
   },
   {
    "id": 570,
