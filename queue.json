@@ -10734,10 +10734,10 @@
    "at": 1798118880,
    "text": "재택하다 책상에 충전기·메모지 널브러진 거 보고 한숨 쉰 밤\n모니터 받침대는 가로 길이랑 서랍 개수부터 보기\n서랍형 모니터 받침대\n책상 위를 좀 비워 보려고",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jvuzTJH2U8",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "18120020345125404",
+   "reply_id": "18151131067607525",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 491,
@@ -10745,7 +10745,11 @@
    "style": "가치형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/vendor_inventory/af5a/a9fce3cb5dab5d92379fe8fcf32d3bafb06c9e27e7e5eebb3570619f48eb.png",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1798119055,
+   "lookup_fail": 0,
+   "posted_at": 1798119080,
+   "reply_tries": 1
   },
   {
    "id": 568,
