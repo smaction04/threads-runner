@@ -10788,10 +10788,10 @@
    "at": 1798094400,
    "text": "베란다 화분 겨울마다 얼려 죽이는 사람? ㅠㅠ\n식물재배기는 한 번에 심는 칸 수랑 놓을 자리 크기부터 보기\nLG 틔운 미니 식물재배기\n창가 말고 실내에서 키워 볼까 고민 중",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jxXfPo3Ic0",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "18036432272684165",
+   "reply_id": "18032844209872079",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 509,
@@ -10799,7 +10799,11 @@
    "style": "전환형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/retail/images/2024/06/05/15/4/e53100d1-3c91-4fcc-add8-257729666ef3.jpg",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1798094428,
+   "lookup_fail": 0,
+   "posted_at": 1798094450,
+   "reply_tries": 1
   },
   {
    "id": 571,
