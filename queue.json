@@ -10924,10 +10924,10 @@
    "at": 1798181100,
    "text": "떡국 끓이려다 냉동실에 떡이 한 줌밖에 없던 날 ㄷㄷ\n떡국떡은 한 봉 무게랑 몇 봉인지부터 보기\n곰곰 쌀 떡국떡 1kg 2개\n한 봉은 바로, 한 봉은 얼려 두기",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jIjSA5Ru2K",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "18231590257340376",
+   "reply_id": "18123060548008909",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 532,
@@ -10935,7 +10935,11 @@
    "style": "발견형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/retail/images/31346547137430-2339312f-220b-49e1-8e99-f451816568f7.jpg",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1798181428,
+   "lookup_fail": 0,
+   "posted_at": 1798181452,
+   "reply_tries": 1
   },
   {
    "id": 577,
