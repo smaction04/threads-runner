@@ -10880,10 +10880,10 @@
    "at": 1798162200,
    "text": "고기 구워 먹자 해 놓고 정육점 가면 부위 이름부터 헷갈리는 사람?\n고기 세트는 부위 구성이랑 몇 인분인지부터 보기\n농협안심한우 구이세트 900g\n부위 섞인 세트로 한 번에 보려고",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jxXgCbglAO",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "18123599023785212",
+   "reply_id": "18142218769643516",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 510,
@@ -10891,7 +10891,11 @@
    "style": "전환형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/retail/images/95958572332171-b522a438-3bd6-4a99-9006-ddcdecc2ae8d.jpg",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1798162260,
+   "lookup_fail": 0,
+   "posted_at": 1798162282,
+   "reply_tries": 1
   },
   {
    "id": 575,
