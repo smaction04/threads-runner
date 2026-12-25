@@ -10898,10 +10898,10 @@
    "at": 1798158600,
    "text": "외출하고 오니 강아지가 또 내 이불 위에서 자고 있던 날 ㅋㅋ\n반려견 방석은 우리 애 몸길이 재 보고 크기부터 고르기\n메모리폼 반려견 방석\n자기 자리 하나 만들어 주려고",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jxXsH9KM5k",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "18367080352216029",
+   "reply_id": "18398540524237868",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 524,
@@ -10909,7 +10909,11 @@
    "style": "이야기형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/vendor_inventory/af10/6b8b0d0538736e171c8acfab17bb0dcb3428417051ac3adc5582fd92d56c.jpg",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1798158636,
+   "lookup_fail": 0,
+   "posted_at": 1798158660,
+   "reply_tries": 1
   },
   {
    "id": 576,
