@@ -10862,10 +10862,10 @@
    "at": 1798187580,
    "text": "난방 틀고 자고 일어나면 목 칼칼한 겨울 아침 ㅠㅠ\n온습도계는 화면 숫자 크기랑 둘 자리부터 보기\n카스 디지털 온습도계\n숫자로 보니까 가습기 켤 때를 알겠더라",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jIjzDx3HgW",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "18104253272207532",
+   "reply_id": "17928868902449585",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 531,
@@ -10873,7 +10873,11 @@
    "style": "공감형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/retail/images/38697928953915-170521ca-6275-4f9b-8b9b-45f905e96395.jpg",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1798188027,
+   "lookup_fail": 0,
+   "posted_at": 1798188049,
+   "reply_tries": 1
   },
   {
    "id": 574,
