@@ -10844,10 +10844,10 @@
    "at": 1798202220,
    "text": "네일숍 예약하려니 몇 주 뒤라는 말 들은 날 ㅠㅠ\n젤네일 세트는 램프 들어 있는지랑 색 개수부터 보기\n제니젤 젤네일 꿀세트\n집에서 천천히 해 보려고",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jxXqs61AjY",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "18136285354878893",
+   "reply_id": "17929697697448378",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 521,
@@ -10855,7 +10855,11 @@
    "style": "가치형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/vendor_inventory/5105/299790095f5d2e2b2ba06b645a75ef090b804c25d078cdb7cc90192b55b0.png",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1798202425,
+   "lookup_fail": 0,
+   "posted_at": 1798202449,
+   "reply_tries": 1
   },
   {
    "id": 573,
