@@ -11026,10 +11026,10 @@
    "at": 1798255440,
    "text": "마스크 쓰고 카페 들어가자마자 안경 하얘진 사람? ㅋㅋ\n김서림방지제는 몇 개 들었는지랑 뿌리는지 바르는지부터 보기\n더클래스 김서림방지제 2개\n안경닦이랑 같이 가방에 넣어 둠",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jIjBSqjeVw",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "18111321506621201",
+   "reply_id": "18241164178325876",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 534,
@@ -11037,7 +11037,11 @@
    "style": "발견형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/retail/images/229879370224217-1c72be14-a8b5-4500-9bb8-0231c4fdf24f.jpg",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1798255845,
+   "lookup_fail": 0,
+   "posted_at": 1798255866,
+   "reply_tries": 1
   },
   {
    "id": 582,
