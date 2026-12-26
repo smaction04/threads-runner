@@ -11012,10 +11012,10 @@
    "at": 1798270080,
    "text": "방학이라 책 펴 놓고 공부하는데 고개 숙이다 목 뻐근한 날\n독서대는 각도 몇 단인지랑 올릴 책 크기부터 보기\n휴대용 회전 독서대\n카페에도 들고 갈 수 있는 걸로 찾는 중",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jIjx8W8vx6",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "18136262179809011",
+   "reply_id": "18165003253509430",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 529,
@@ -11023,7 +11023,11 @@
    "style": "이야기형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/vendor_inventory/3389/66ae3f8c3a8ec1c6563f289c0c48136928677d4bc502682b55fb9bc35c0f.jpg",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1798270234,
+   "lookup_fail": 0,
+   "posted_at": 1798270251,
+   "reply_tries": 1
   },
   {
    "id": 581,
