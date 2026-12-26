@@ -10954,10 +10954,10 @@
    "at": 1798281240,
    "text": "다이어리 첫 장에 뭐 쓸지 펜만 만지작거린 밤\n만년필은 펜촉 굵기랑 잉크 넣는 방식부터 보기\n라미 사파리 만년필\n하나 사 두면 오래 쓰는 물건",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jxXttKa6XA",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "18135235906857655",
+   "reply_id": "17891402553502903",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 525,
@@ -10965,7 +10965,11 @@
    "style": "가치형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/retail/images/1749296728907758-c7ab6283-90b3-4850-9afe-37abcf5be57a.jpg",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1798281626,
+   "lookup_fail": 0,
+   "posted_at": 1798281649,
+   "reply_tries": 1
   },
   {
    "id": 578,
