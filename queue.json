@@ -10990,10 +10990,10 @@
    "at": 1798260000,
    "text": "주말 낮에 출출한데 나가기 귀찮을 때 다들 뭐 먹어?\n호빵은 몇 개입인지랑 데우는 방법부터 보기\n삼립 단팥 호빵 12개입\n출출할 때 하나씩 꺼내 데워 먹는 중",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jIjA7wE2q4",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "17999751915061170",
+   "reply_id": "18672956203040705",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 533,
@@ -11001,7 +11001,11 @@
    "style": "추천형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/retail/images/41696011206929-b112f1dc-7606-4043-97d9-ac32f832c5ed.jpg",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1798260037,
+   "lookup_fail": 0,
+   "posted_at": 1798260059,
+   "reply_tries": 1
   },
   {
    "id": 580,
