@@ -31978,3 +31978,9 @@
 {"step": "style-fix", "id": 599, "style": "질문형", "t": "2026-12-27 08:12:25Z"}
 {"step": "style-fix", "id": 600, "style": "질문형", "t": "2026-12-27 08:12:25Z"}
 {"step": "style-fix", "id": 601, "style": "발견형", "t": "2026-12-27 08:25:51Z"}
+{"step": "status", "due": [584], "pending": 17, "t": "2026-12-27 08:30:35Z"}
+{"step": "publish-timing", "kind": "post", "gap_sec": 17.8, "attempts": 1, "t": "2026-12-27 08:30:56Z"}
+{"id": 584, "step": "post", "post_id": "18116814689580248", "t": "2026-12-27 08:30:56Z"}
+{"step": "publish-timing", "kind": "reply", "gap_sec": 21.1, "attempts": 1, "t": "2026-12-27 08:31:27Z"}
+{"id": 584, "step": "reply", "reply_id": "17906284065406024", "t": "2026-12-27 08:31:27Z"}
+{"id": 584, "step": "verify", "result": "ok", "url": "https://www.threads.com/@happyday_more/post/DhcgLVBldLU", "t": "2026-12-27 08:31:27Z"}

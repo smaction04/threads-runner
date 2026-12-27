@@ -11108,10 +11108,10 @@
    "at": 1798360200,
    "text": "노트북에 C타입 구멍 두 개뿐이라 마우스 꽂으면 끝인 사람?\n허브는 포트 몇 개인지랑 충전도 같이 되는지부터 보기\n코드웨이 8포트 C타입 허브\n마우스·충전기·USB 한 번에 꽂으려고",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jIjFCFpPi1",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "18116814689580248",
+   "reply_id": "17906284065406024",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 538,
@@ -11119,7 +11119,11 @@
    "style": "전환형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/retail/images/8504007303264-8898ec6d-d6b6-420c-bc49-d5bbdb347de2.jpg",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1798360235,
+   "lookup_fail": 0,
+   "posted_at": 1798360256,
+   "reply_tries": 1
   },
   {
    "id": 585,
