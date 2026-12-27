@@ -32005,3 +32005,5 @@
 {"step": "status", "due": [], "pending": 15, "t": "2026-12-27 14:00:41Z"}
 {"step": "whoami", "username": "happyday_more", "dry": false, "t": "2026-12-27 15:00:42Z"}
 {"step": "status", "due": [], "pending": 15, "t": "2026-12-27 15:00:42Z"}
+{"step": "refill-claude-needed", "pending": 15, "t": "2026-12-27 15:47:16Z"}
+{"step": "refill-alert-sent", "reason": "refill-claude-needed", "telegram": true, "t": "2026-12-27 15:47:17Z"}
