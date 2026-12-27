@@ -11086,10 +11086,10 @@
    "at": 1798342380,
    "text": "거울 보다 코털 삐져나온 거 발견하고 놀란 아침 ㄷㄷ\n코털정리기는 물로 씻을 수 있는지랑 건전지인지 충전인지부터 보기\n파나소닉 코털정리기\n가위로 하다 찔려 본 사람한테",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jIjCCQzNRI",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "18176089528476632",
+   "reply_id": "17880085374638903",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 535,
@@ -11097,7 +11097,11 @@
    "style": "한줄형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/retail/images/941218084767565-ab415172-63f8-4e29-b481-d7d44e1d782b.jpg",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1798342841,
+   "lookup_fail": 0,
+   "posted_at": 1798342864,
+   "reply_tries": 1
   },
   {
    "id": 584,
