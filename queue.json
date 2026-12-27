@@ -11064,10 +11064,10 @@
    "at": 1798338060,
    "text": "폰에 쌓인 가족 사진, 정작 다시 보는 일 없지 않아?\n디지털액자는 화면 크기랑 사진 넣는 방법부터 보기\n카멜 IPS 디지털액자\n부모님 댁 거실에 두는 선물로 보는 중",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jxXjNKp7wy",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "17868797043694959",
+   "reply_id": "18342700447263875",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 514,
@@ -11075,7 +11075,11 @@
    "style": "가치형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/product/image/vendoritem/2019/05/02/4312794720/39a4089f-c257-40d6-8919-54a728f31cda.jpg",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1798338651,
+   "lookup_fail": 0,
+   "posted_at": 1798338672,
+   "reply_tries": 1
   },
   {
    "id": 583,
