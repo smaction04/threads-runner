@@ -11144,10 +11144,10 @@
    "at": 1798355820,
    "text": "오래된 차 핸들 겉이 벗겨져서 손에 가루 묻어나는 날 ㅠㅠ\n핸들커버는 우리 차 핸들 지름부터 재 보기\n메이튼 가죽 핸들커버\n가죽 커버로 바꿔 볼까 하는 중",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jIjDnu2ji8",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "18126968227942746",
+   "reply_id": "18039080285674500",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 536,
@@ -11155,7 +11155,11 @@
    "style": "발견형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/retail/images/2879254690482487-3c162271-04a5-43e2-8bdd-6c0a1a294552.jpg",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1798356030,
+   "lookup_fail": 0,
+   "posted_at": 1798356054,
+   "reply_tries": 1
   },
   {
    "id": 587,
