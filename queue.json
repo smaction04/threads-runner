@@ -11130,10 +11130,10 @@
    "at": 1798377240,
    "text": "집들이 손님 오는데 그릇 짝이 하나도 안 맞던 날 ㅋㅋ\n식기세트는 몇 인용인지랑 전자레인지 되는지부터 보기\n보담 6인 식기 홈세트\n그릇 한 번에 맞추려고",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jxXkE9FsBw",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "17952931149379723",
+   "reply_id": "18111700592365589",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 515,
@@ -11141,7 +11141,11 @@
    "style": "이야기형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/vendor_inventory/1031/fc52dec16c6a48332dc3d1608759dd9824f6ad09326bf0955450347a6a16.jpg",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1798377628,
+   "lookup_fail": 0,
+   "posted_at": 1798377652,
+   "reply_tries": 1
   },
   {
    "id": 586,
