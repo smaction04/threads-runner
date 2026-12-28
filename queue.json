@@ -11174,10 +11174,10 @@
    "at": 1798463820,
    "text": "와인 따다 코르크 부러져서 병 속에 빠진 밤 ㄷㄷ\n전동 와인오프너는 충전식인지 건전지인지부터 보기\n크리스탈클라우드 와인오프너\n손으로 돌려 따는 게 서툰 사람한테",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jIjGm8wnxQ",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "18039682127674081",
+   "reply_id": "18023228333975592",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 539,
@@ -11185,7 +11185,11 @@
    "style": "공감형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/vendor_inventory/3d77/7ef756a4d781f01be62b2472dc1ed023985e608e7fea7c9b0ff1a42ef3ef.jpg",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1798464028,
+   "lookup_fail": 0,
+   "posted_at": 1798464052,
+   "reply_tries": 1
   },
   {
    "id": 588,
