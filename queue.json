@@ -11320,10 +11320,10 @@
    "at": 1798499760,
    "text": "설거지하고 칼 꽂으려는데 칼꽂이 바닥에 물이 고여 있던 날 ㄷㄷ\n칼세트는 칼 몇 자루인지랑 놓을 자리 크기부터 보기\n쿠진 칼 살균건조기 칼세트\n칼이랑 칼꽂이를 한 번에 바꾸려고",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jxXrXgjbEa",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "18159014617544816",
+   "reply_id": "18114844288900568",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 523,
@@ -11331,7 +11331,11 @@
    "style": "발견형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/vendor_inventory/bc9d/e6fc9ad71e5e7b757d61e28af98196e0c83ac632a5997b1e2e67417085d9.jpg",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1798500030,
+   "lookup_fail": 0,
+   "posted_at": 1798500053,
+   "reply_tries": 1
   },
   {
    "id": 595,
