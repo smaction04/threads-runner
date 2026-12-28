@@ -11214,10 +11214,10 @@
    "at": 1798457580,
    "text": "아침에 커튼 걷었더니 창문에 물이 줄줄 흐르는 집, 나만 그래? ㅠㅠ\n물기제거기는 날 폭이랑 손잡이 길이부터 보기\n훠링 실리콘 물기제거기\n창틀에 고이기 전에 밀어 내리려고",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jOQVFXpjZk",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "18510320044107169",
+   "reply_id": "18100038410663356",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 554,
@@ -11225,7 +11225,11 @@
    "style": "질문형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/retail/images/81857394900451-3a78439d-6800-4fec-b8e8-9b8b2d4fa945.png",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1798458028,
+   "lookup_fail": 0,
+   "posted_at": 1798458053,
+   "reply_tries": 1
   },
   {
    "id": 590,
