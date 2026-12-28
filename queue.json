@@ -11192,10 +11192,10 @@
    "at": 1798429920,
    "text": "아기 안고 집 앞 마트 다녀왔더니 팔이 후들거린 날 ㅠㅠ\n힙시트는 우리 아기 몸무게랑 허리 둘레 맞는지부터 보기\n에르고베이비 힙시트 알타\n팔로만 안고 다니던 집에서 보는 중",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jxXpH2hQey",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "18161787601527317",
+   "reply_id": "18112010036370980",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 520,
@@ -11203,7 +11203,11 @@
    "style": "공감형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/retail/images/3923471536858814-1640b3a2-3a67-4dde-b236-a827520f83ac.jpg",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1798430442,
+   "lookup_fail": 0,
+   "posted_at": 1798430464,
+   "reply_tries": 1
   },
   {
    "id": 589,
