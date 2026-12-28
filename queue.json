@@ -11254,10 +11254,10 @@
    "at": 1798445820,
    "text": "노래방 가자니 애들이 아직 어린데, 다들 집에서 뭐 하고 놀아?\n노래방 마이크는 마이크 몇 개인지랑 연결 방식부터 보기\n펜톤 블루투스 노래방 마이크\n거실에서 한 곡씩 돌아가며 부르려고",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jxXrcIWEsm",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "18153628399569328",
+   "reply_id": "17922932958520087",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 522,
@@ -11265,7 +11265,11 @@
    "style": "질문형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/vendor_inventory/246a/4c3527305a790257a3cf1956b1f8651f9346f7fa8f6d8f5fb227da74edc5.png",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1798446028,
+   "lookup_fail": 0,
+   "posted_at": 1798446051,
+   "reply_tries": 1
   },
   {
    "id": 592,
