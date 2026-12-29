@@ -11350,10 +11350,10 @@
    "at": 1798547400,
    "text": "밤에 타코야끼 생각나는데 동네에 파는 데 없는 사람?\n타코야끼 기계는 한 번에 몇 알 되는지랑 판 크기부터 보기\n가정용 타코야끼 기계\n주말에 집에서 굴려 먹어 보려고",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jIjUPeU1wO",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "18005573994062353",
+   "reply_id": "18136715734700342",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 547,
@@ -11361,7 +11361,11 @@
    "style": "질문형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/vendor_inventory/cc5e/1188d98bfd7362641ba4f0cfbef68ca781f3193d9a3c644af822249d4b2b.jpg",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1798547436,
+   "lookup_fail": 0,
+   "posted_at": 1798547461,
+   "reply_tries": 1
   },
   {
    "id": 596,
