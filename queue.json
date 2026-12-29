@@ -11368,10 +11368,10 @@
    "at": 1798539120,
    "text": "탄산수 빈 병 분리수거하다 한 봉지 가득 나온 날\n탄산수제조기는 가스통 구하기 쉬운지랑 놓을 자리부터 보기\n딜라이트소다 탄산수제조기\n사다 나르는 거 줄여 보려고",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jxYph5Evvw",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "17889468678629456",
+   "reply_id": "18112990160361594",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 526,
@@ -11379,7 +11379,11 @@
    "style": "발견형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/vendor_inventory/0ee0/0ce1e4d0f900da4c40844cb040299c20b2d5d024c8eb28950ea7edfcaff0.jpg",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1798539629,
+   "lookup_fail": 0,
+   "posted_at": 1798539652,
+   "reply_tries": 1
   },
   {
    "id": 597,
