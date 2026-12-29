@@ -11284,10 +11284,10 @@
    "at": 1798511160,
    "text": "떡국 먹고 나면 TV만 틀어 놓는 1월 1일, 우리 집만 그래? ㅋㅋ\n윷놀이는 윷 재질이랑 말판 들어 있는지부터 보기\n세종사 박달나무 윷놀이\n설거지 내기 한 판 하려고",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jOQUBc1wmO",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "18664642150017901",
+   "reply_id": "18087508343753696",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 553,
@@ -11295,7 +11295,11 @@
    "style": "질문형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/vendor_inventory/eabf/e186f183542db7b25e18ed9b4322bbb6758d7739a35cb45221698c84e3e0.jpg",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1798511449,
+   "lookup_fail": 0,
+   "posted_at": 1798511472,
+   "reply_tries": 1
   },
   {
    "id": 593,
