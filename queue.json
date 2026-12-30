@@ -11412,10 +11412,10 @@
    "at": 1798594680,
    "text": "스키장에서 고글 빌리려다 줄 보고 그냥 돌아선 아침 ㅠㅠ\n스키 고글은 안경 위에 쓸 수 있는지부터 보기\n오클랜즈 스키 고글 S7\n올겨울엔 내 거 하나 들고 가려고",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jxXoTJjqZE",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "18206311237380575",
+   "reply_id": "18136951450916595",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 519,
@@ -11423,7 +11423,11 @@
    "style": "이야기형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/vendor_inventory/6eaf/0735e8d18cb276553ec99668c5115f82966d001d4877fbef1d6a5c6a7709.jpg",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1798594829,
+   "lookup_fail": 0,
+   "posted_at": 1798594853,
+   "reply_tries": 1
   },
   {
    "id": 599,
