@@ -11474,10 +11474,10 @@
    "at": 1798606140,
    "text": "책상 밑 청소하다 멀티탭에 먼지 뭉치 엉킨 거 본 날 ㄷㄷ\n멀티탭 정리함은 우리 집 멀티탭 길이 재 보고 고르기\n마켓플랜 멀티탭 정리함\n바닥에 널린 선부터 넣어 두려고",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jOQSO0MvNQ",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "18125290808002081",
+   "reply_id": "18028828490929171",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 551,
@@ -11485,7 +11485,11 @@
    "style": "발견형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/retail/images/4188146541255510-eaf986a1-0639-474f-8401-dee340837d5f.jpg",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1798606227,
+   "lookup_fail": 0,
+   "posted_at": 1798606250,
+   "reply_tries": 1
   },
   {
    "id": 602,
