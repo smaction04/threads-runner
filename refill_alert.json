@@ -2,6 +2,6 @@
  "reason": "refill-claude-needed",
  "day": "2027-01-03",
  "at": 1798645638,
- "followup": false,
+ "followup": true,
  "sent": true
 }
