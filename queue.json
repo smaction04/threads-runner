@@ -11460,10 +11460,10 @@
    "at": 1798622220,
    "text": "저녁 먹고 나면 꼭 단 거 찾는 사람? ㅋㅋ\n곶감은 한 봉 무게랑 몇 개쯤 들었는지부터 보기\n상주곶감 실속형 1kg\n냉동실에 넣어 두고 하나씩 꺼내 먹으려고",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jOQRW4Nl48",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "18098090987697789",
+   "reply_id": "18589432894079710",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 550,
@@ -11471,7 +11471,11 @@
    "style": "질문형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/vendor_inventory/e036/92167514c6f3e34db64d4316a80d886387a064055d20449e7ad99359ea42.png",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1798622428,
+   "lookup_fail": 0,
+   "posted_at": 1798622452,
+   "reply_tries": 1
   },
   {
    "id": 601,
