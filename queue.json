@@ -11438,10 +11438,10 @@
    "at": 1798615980,
    "text": "부모님 화장품 떨어진 거, 다들 어떻게 알아채?\n세럼은 용량(ml)이랑 쓰던 제품 맞는지부터 보기\n에스티로더 갈색병 세럼\n쓰시던 걸로 하나 채워 드리려고",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jjCnsfwJCm",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "18106361171418166",
+   "reply_id": "18142684294659334",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 438,
@@ -11449,7 +11449,11 @@
    "style": "질문형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/1025_amir_coupang_oct_80k/1d25/d4ecb004fa7991653a72a6d8858905138ffa929e3b974ede15c108b11725.jpg",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1798616445,
+   "lookup_fail": 0,
+   "posted_at": 1798616467,
+   "reply_tries": 1
   },
   {
    "id": 600,
