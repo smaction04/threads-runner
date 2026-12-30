@@ -11394,10 +11394,10 @@
    "at": 1798601580,
    "text": "찜질방 불가마 들어갔다가 얼굴부터 뜨거워서 바로 나온 날 ㅋㅋ\n사우나모자는 얼굴까지 덮는지랑 소재부터 보기\n로니베이 여성 사우나모자\n수건 둘둘 말고 버티던 사람한테",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jOQQjVuNhc",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "17973631395237621",
+   "reply_id": "18102348890262917",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 548,
@@ -11405,7 +11405,11 @@
    "style": "공감형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/vendor_inventory/d422/db65f5c0142dbe13822d797ea876146164719c05974f125b3d20755d1359.png",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1798602027,
+   "lookup_fail": 0,
+   "posted_at": 1798602056,
+   "reply_tries": 1
   },
   {
    "id": 598,
