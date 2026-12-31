@@ -11566,10 +11566,10 @@
    "at": 1798700880,
    "text": "춥다고 저녁 산책 일주일째 빼먹은 날 ㅠㅠ\n트램펄린은 접었을 때 크기랑 버티는 몸무게부터 보기\n아이워너 접이식 트램펄린\n세워 둘 자리부터 재 보는 중",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jOQRchmhEq",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "18143851420649985",
+   "reply_id": "18124907888002685",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 549,
@@ -11577,7 +11577,11 @@
    "style": "공감형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/retail/images/4946208693682524-c3d5fdfb-2ea0-4660-8bfb-fdd5661b598a.jpg",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1798701027,
+   "lookup_fail": 0,
+   "posted_at": 1798701048,
+   "reply_tries": 1
   },
   {
    "id": 606,
