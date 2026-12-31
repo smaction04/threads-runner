@@ -11522,10 +11522,10 @@
    "at": 1798681860,
    "text": "아침마다 두유 사러 편의점 들르다 지각할 뻔한 날 ㅠㅠ\n두유제조기는 용량이랑 세척 방법부터 보기\n에버홈 두유제조기 1.2L\n집에서 콩으로 해 보려고",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jxYIV3ep08",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "18390850351233155",
+   "reply_id": "17920066785582835",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 527,
@@ -11533,7 +11533,11 @@
    "style": "이야기형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/retail/images/2025/03/28/14/2/5227c7a4-c533-47f3-a16c-9f586c6ffee4.jpg",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1798682444,
+   "lookup_fail": 0,
+   "posted_at": 1798682467,
+   "reply_tries": 1
   },
   {
    "id": 604,
