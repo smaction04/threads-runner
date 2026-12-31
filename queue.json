@@ -11548,10 +11548,10 @@
    "at": 1798722600,
    "text": "냉장고 위, 다들 언제 마지막으로 닦아 봤어? ㅋㅋ\n먼지털이는 손잡이 길이부터 보기\n네이쳐리빙 양모 먼지털이\n자기 전에 한 번 훑고 자려고",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jOQXpB6Xmu",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "18083126669760997",
+   "reply_id": "18161134102557830",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 556,
@@ -11559,7 +11559,11 @@
    "style": "질문형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/1025_amir_coupang_oct_80k/e4f0/cc3fb540281290c1d9559efc91e02c03a25f0cc55c1faf986d9502d08702.jpg",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1798722632,
+   "lookup_fail": 0,
+   "posted_at": 1798722655,
+   "reply_tries": 1
   },
   {
    "id": 605,
