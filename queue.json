@@ -11504,10 +11504,10 @@
    "at": 1798688820,
    "text": "안경알만 닦고 코받침 틈새는 못 본 척한 사람? ㅋㅋ\n초음파세척기는 안경이 통에 들어가는지부터 보기\n닥터오자와 초음파세척기\n안경이랑 반지 같이 담가 보려고",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jIjIDrQRa0",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "18246935251316433",
+   "reply_id": "18104133851422587",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 542,
@@ -11515,7 +11515,11 @@
    "style": "질문형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/vendor_inventory/ce1e/f8a8c4b0963a426f6f3d109e4272ec3d607b6a739579a40b5ac785fc727f.jpg",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1798689023,
+   "lookup_fail": 0,
+   "posted_at": 1798689051,
+   "reply_tries": 1
   },
   {
    "id": 603,
