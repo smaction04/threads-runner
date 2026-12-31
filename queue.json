@@ -11588,10 +11588,10 @@
    "at": 1798710360,
    "text": "변기 닦고 젖은 솔 둘 데 없어서 두리번거린 저녁 ㅠㅠ\n변기솔은 벽에 어떻게 붙이는지부터 보기\n인앳홈 벽부착 변기솔 2개\n화장실 바닥에서 치워 보려고",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jOQYhTtbvo",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "18660926821013050",
+   "reply_id": "18511624213109868",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 557,
@@ -11599,7 +11599,11 @@
    "style": "공감형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/retail/images/51712268649059-cdcb008e-4f93-47c9-b905-e1a7790ec6b0.jpg",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1798710626,
+   "lookup_fail": 0,
+   "posted_at": 1798710648,
+   "reply_tries": 1
   },
   {
    "id": 607,
