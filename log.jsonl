@@ -32450,3 +32450,5 @@
 {"step": "publish-timing", "kind": "reply", "gap_sec": 21.3, "attempts": 1, "t": "2027-01-01 07:51:38Z"}
 {"id": 608, "step": "reply", "reply_id": "18074574326619972", "t": "2027-01-01 07:51:38Z"}
 {"id": 608, "step": "verify", "result": "ok", "url": "https://www.threads.com/@happyday_more/post/DhpTl_2m_dO", "t": "2027-01-01 07:51:38Z"}
+{"step": "whoami", "username": "happyday_more", "dry": false, "t": "2027-01-01 08:00:36Z"}
+{"step": "status", "due": [], "pending": 7, "t": "2027-01-01 08:00:36Z"}
