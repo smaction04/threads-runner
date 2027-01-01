@@ -11632,10 +11632,10 @@
    "at": 1798789560,
    "text": "손으로 만드는 취미, 다들 며칠이나 가? ㅋㅋ\n우드퍼즐은 조각 몇 개인지랑 완성 크기부터 보기\n로보타임 첼로 우드퍼즐\n책상에 앉아 하나씩 끼워 보려고",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jOQTHjdB1M",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "17960889561038355",
+   "reply_id": "18074574326619972",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 552,
@@ -11643,7 +11643,11 @@
    "style": "질문형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/vendor_inventory/2062/9f0d17bdc76f999b5b49e8e3115534cb52dfb3ee3cd1ca7717b142a9ee00.jpg",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1798789845,
+   "lookup_fail": 0,
+   "posted_at": 1798789867,
+   "reply_tries": 1
   },
   {
    "id": 609,
