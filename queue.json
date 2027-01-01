@@ -11654,10 +11654,10 @@
    "at": 1798798200,
    "text": "딸기 씻어 놓고 전화 한 통 받고 왔더니 꼭지만 남은 저녁 ㅋㅋ\n딸기는 무게랑 알 크기부터 보기\n설향 딸기 500g\n이번엔 내 몫부터 덜어 두려고",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jOQZ3tN6Mm",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "18026662862970479",
+   "reply_id": "17922729987264723",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 559,
@@ -11665,7 +11665,11 @@
    "style": "이야기형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/retail/images/115060604773928-d16e4039-496f-49e8-863b-5af03bd38df9.jpg",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1798798223,
+   "lookup_fail": 0,
+   "posted_at": 1798798253,
+   "reply_tries": 1
   },
   {
    "id": 610,
