@@ -11686,10 +11686,10 @@
    "at": 1798774980,
    "text": "식구마다 밥 먹는 시간이 달라서 국만 세 번 데운 날 ㅠㅠ\n푸드워머는 펼친 크기랑 온도 조절되는지부터 보기\n키친먼트 푸드워머 보온매트\n접어서 넣어 둘 수 있는 걸로 보는 중",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jOQWxOQc0q",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "18157645483522733",
+   "reply_id": "18031229477945812",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 555,
@@ -11697,7 +11697,11 @@
    "style": "공감형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/vendor_inventory/b785/3f1d9a6ca4428d41bbb2dfc76504797331a8ee5c34c50494289225914d88.jpg",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1798775424,
+   "lookup_fail": 0,
+   "posted_at": 1798775447,
+   "reply_tries": 1
   },
   {
    "id": 612,
