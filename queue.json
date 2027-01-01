@@ -11614,10 +11614,10 @@
    "at": 1798805160,
    "text": "운동화 빨아 널었는데 사흘째 앞코가 축축한 날 ㅠㅠ\n신발건조기는 우리 집 신발에 들어가는 크기인지부터 보기\n브리즈케어 UV 신발건조기\n운동화 두 켤레로 버티는 집에서 보는 중",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jIjT37vqOO",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "18142309492792851",
+   "reply_id": "18146111545540755",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 540,
@@ -11625,7 +11625,11 @@
    "style": "이야기형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/vendor_inventory/image_audit/prod/618b3be82d20a98a567026e3fe87a93e_1794786096162.png",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1798805424,
+   "lookup_fail": 0,
+   "posted_at": 1798805450,
+   "reply_tries": 1
   },
   {
    "id": 608,
