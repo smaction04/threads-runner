@@ -11668,10 +11668,10 @@
    "at": 1798782360,
    "text": "폰에 사진은 몇천 장인데 벽엔 한 장도 없는 사람?\n포토프린터는 인화지 몇 장 들었는지랑 사진 크기부터 보기\n캐논 인스픽 P2 포토프린터\n작년 사진부터 골라 뽑으려고",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jIjJnJNc3o",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "18125617051955683",
+   "reply_id": "18132157858902177",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 543,
@@ -11679,7 +11679,11 @@
    "style": "질문형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/retail/images/258207966668423-696e95e4-bb01-40a4-83e7-64aa3ee427fd.jpg",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1798782622,
+   "lookup_fail": 0,
+   "posted_at": 1798782646,
+   "reply_tries": 1
   },
   {
    "id": 611,
