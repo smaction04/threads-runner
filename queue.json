@@ -11778,10 +11778,10 @@
    "at": 1798854900,
    "text": "아이 숙제 뽑다가 종이 떨어져서 밤에 문구점 찾아 나선 날 ㅠㅠ\nA4 용지는 모두 몇 장인지랑 종이 두께부터 보기\n더블에이 A4 용지 2500매\n한 상자 들여놓고 한동안 잊고 살려고",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jT0cAIV9HM",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "17992876490891865",
+   "reply_id": "17980755249187924",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 561,
@@ -11789,7 +11789,11 @@
    "style": "이야기형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/vendor_inventory/1b19/b18c752ef1728cecf3b32a8cd3179505cddb8b234e08e69d8e89f8557152.jpg",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1798855236,
+   "lookup_fail": 0,
+   "posted_at": 1798855259,
+   "reply_tries": 1
   },
   {
    "id": 616,
