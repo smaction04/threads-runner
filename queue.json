@@ -11724,10 +11724,10 @@
    "at": 1798867140,
    "text": "샐러드 먹겠다고 채소 한 봉지 썰다 벌써 지친 날 ㅠㅠ\n올리브유는 용량이랑 압착인지부터 보기\n해표 압착 올리브유 900ml\n식초랑 섞어서 드레싱부터 만들어 볼래",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jT0bQg0jPU",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "18514075819100121",
+   "reply_id": "18180248380455723",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 560,
@@ -11735,7 +11735,11 @@
    "style": "공감형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/retail/images/342190385861146-ad324c4d-0e8b-493e-8394-f28c9154a576.jpg",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1798867246,
+   "lookup_fail": 0,
+   "posted_at": 1798867269,
+   "reply_tries": 1
   },
   {
    "id": 613,
