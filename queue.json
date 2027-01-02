@@ -11764,10 +11764,10 @@
    "at": 1798873920,
    "text": "방학이라 심심하다는 말만 하루에 스무 번 들은 날 ㅋㅋ\n자석블록은 조각 수랑 몇 살부터 쓰는지 보기\n네오크래프트 자석블럭 300개\n거실에 쏟아 놓고 같이 만들어 보려고",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jT0hOsr0hM",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "18014817041991215",
+   "reply_id": "18121570112033853",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 568,
@@ -11775,7 +11775,11 @@
    "style": "이야기형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/vendor_inventory/4cef/63a9caa204b73605872525f08f70e592b18af3a88850ed42bf35c6a5bad8.png",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1798874423,
+   "lookup_fail": 0,
+   "posted_at": 1798874447,
+   "reply_tries": 1
   },
   {
    "id": 615,
