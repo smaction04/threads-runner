@@ -11746,10 +11746,10 @@
    "at": 1798891560,
    "text": "하루 종일 앉아 있다 집에 오면 뭐부터 해?\n거꾸리는 내 키에 맞는지랑 발목 잡아 주는 방식부터 보기\n대한스포츠 거꾸리\n헬스장 말고 집에서 한번 매달려 볼까 싶어",
    "comment": "[광고] 이 게시글은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\nhttps://link.coupang.com/a/jT0jhEgEVw",
-   "status": "scheduled",
-   "post_id": null,
-   "reply_id": null,
-   "verified": null,
+   "status": "published",
+   "post_id": "18665870338028029",
+   "reply_id": "18087504914356011",
+   "verified": "ok",
    "error": null,
    "source_draft": null,
    "product": 570,
@@ -11757,7 +11757,11 @@
    "style": "질문형",
    "spcl": 1,
    "image_url": "https://thumbnail6.coupangcdn.com/thumbnails/remote/600x600ex/image/vendor_inventory/image_audit/prod/9287a140-ee2c-4b9f-94d4-ed36928c6e9d_fixing_v2.png",
-   "guide": 1
+   "guide": 1,
+   "publishing_at": 1798891824,
+   "lookup_fail": 0,
+   "posted_at": 1798891851,
+   "reply_tries": 1
   },
   {
    "id": 614,
